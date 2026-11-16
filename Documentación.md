@@ -55,6 +55,48 @@ Mencionar que se han introducido de manera intencional pequeños fallos, entre l
 
 ### Fase 2: Citas Médicas
 
+### Fase 3: Análisis Clínicos
+
+### Fase 4: Facturación
+
+La tabla de facturación es sobre la misma base de datos en local que en la fase 1: "HospitalVillaSalud".
+
+El siguiente código muestra la creación de la tabla "Pacientes" con sus campos y restricciones.
+
+``` sql
+GO 
+CREATE TABLE Facturas (
+	id_factura INT IDENTITY(1,1) PRIMARY KEY,
+	id_paciente INT NOT NULL,
+	id_cita	INT NOT NULL,
+	fecha_emision DATE NOT NULL,
+	base_imponible	DECIMAL(10,2) NOT NULL,
+	iva_pct	DECIMAL(4,2) NOT NULL,
+	total DECIMAL(10,2) NOT NULL,
+	estado_pago	VARCHAR(15) NOT NULL,
+	fecha_pago	DATE NULL,
+	metodo_pago	VARCHAR(20) NULL,
+	updated_at	DATETIME NOT NULL DEFAULT GETDATE()
+	CONSTRAINT FK_facturas_pacientes FOREIGN KEY (id_paciente) REFERENCES Pacientes(id_paciente)
+);
+GO
+```
+
+Algunos campos que considero interesante explicar de donde provienen, qué contienen o algún detalle interesante relacionado a las decisiones de diseño. 
+
+- "id_paciente" funciona como una foreing key a la columna "id_paciente" de la tabla Pacientes.
+
+- "id_cita" proviene del csv (fase 2 de este documento). Funcionaría teóricamente como foreign key pero no lo hace al no poder configurarse este tipo de relaciones en un CSV.
+
+- "total" lo guardamos en origen para comprobar en la fase de limpieza de datos si coincide. Si todo es correcto total = base_imponible * (1 + iva_pct / 100)
+
+- "estado_pago" no es un campo que permita texto libre. Hay tres estados permitidos: Pendiente, Pagada, Anulada.
+
+- "fecha_pago" y "método_pago" admite nulos mientras el pago esté pendiente.
+
+Una vez generada la estructura de los datos vamos a generar un conjunto de estos con los que poder trabajar en las fases posteriores:
+
+
 
 
 
