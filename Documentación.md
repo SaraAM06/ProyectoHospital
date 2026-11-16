@@ -84,15 +84,15 @@ GO
 
 Algunos campos que considero interesante explicar de donde provienen, qué contienen o algún detalle interesante relacionado a las decisiones de diseño. 
 
-- "id_paciente" funciona como una foreing key a la columna "id_paciente" de la tabla Pacientes.
+- `id_paciente` funciona como una foreing key a la columna "id_paciente" de la tabla Pacientes.
 
-- "id_cita" proviene del csv (fase 2 de este documento). Funcionaría teóricamente como foreign key pero no lo hace al no poder configurarse este tipo de relaciones en un CSV.
+- `id_cita` proviene del csv (fase 2 de este documento). Funcionaría teóricamente como foreign key pero no lo hace al no poder configurarse este tipo de relaciones en un CSV.
 
-- "total" lo guardamos en origen para comprobar en la fase de limpieza de datos si coincide. Si todo es correcto total = base_imponible * (1 + iva_pct / 100)
+- `total` lo guardamos en origen para comprobar en la fase de limpieza de datos si coincide. Si todo es correcto total = base_imponible * (1 + iva_pct / 100)
 
-- "estado_pago" no es un campo que permita texto libre. Hay tres estados permitidos: Pendiente, Pagada, Anulada.
+- `estado_pago` no es un campo que permita texto libre. Hay tres estados permitidos: Pendiente, Pagada, Anulada.
 
-- "fecha_pago" y "método_pago" admite nulos mientras el pago esté pendiente.
+- `fecha_pago` y "método_pago" admite nulos mientras el pago esté pendiente.
 
 Una vez generada la estructura de los datos vamos a generar un conjunto de estos con los que poder trabajar en las fases posteriores:
 
