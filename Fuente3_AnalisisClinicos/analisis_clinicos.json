@@ -1,0 +1,1324 @@
+[
+  {
+    "id_analisis": "AN-0001",
+    "id_paciente": 22,
+    "id_cita": null,
+    "fecha_toma": "2026-10-13T12:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 3.5,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 1.6,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-10-14T12:00:00"
+  },
+  {
+    "id_analisis": "AN-0002",
+    "id_paciente": 13,
+    "id_cita": 19,
+    "fecha_toma": "2026-05-28T11:00:00",
+    "tipo_analisis": "Hemograma",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "Hemoglobina",
+        "valor": 14.5,
+        "unidad": "g/dL",
+        "rango_referencia": "12.0-17.5"
+      },
+      {
+        "parametro": "Leucocitos",
+        "valor": 11.4,
+        "unidad": "10^3/uL",
+        "rango_referencia": "4.0-11.0"
+      },
+      {
+        "parametro": "Plaquetas",
+        "valor": 288.4,
+        "unidad": "10^3/uL",
+        "rango_referencia": "150-400"
+      }
+    ],
+    "updated_at": "2026-05-29T11:00:00"
+  },
+  {
+    "id_analisis": "AN-0003",
+    "id_paciente": 21,
+    "id_cita": 27,
+    "fecha_toma": "2026-08-23T10:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": null,
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 2.1,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 1.3,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-08-24T10:00:00"
+  },
+  {
+    "id_analisis": "AN-0004",
+    "id_paciente": 26,
+    "id_cita": null,
+    "fecha_toma": "2026-08-07T10:00:00",
+    "tipo_analisis": "Bioquímica",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "Glucosa",
+        "valor": 98.1,
+        "unidad": "mg/dL",
+        "rango_referencia": "70-100"
+      },
+      {
+        "parametro": "Colesterol total",
+        "valor": 160.7,
+        "unidad": "mg/dL",
+        "rango_referencia": "<200"
+      },
+      {
+        "parametro": "Creatinina",
+        "valor": 1.3,
+        "unidad": "mg/dL",
+        "rango_referencia": "0.6-1.2"
+      }
+    ],
+    "updated_at": "2026-08-08T10:00:00"
+  },
+  {
+    "id_analisis": "AN-0005",
+    "id_paciente": 10,
+    "id_cita": 15,
+    "fecha_toma": "2026-05-27T11:00:00",
+    "tipo_analisis": "Hemograma",
+    "laboratorio": "Laboratorio Central Madrid",
+    "resultados": [
+      {
+        "parametro": "Hemoglobina",
+        "valor": "13,2",
+        "unidad": "g/dL",
+        "rango_referencia": "12.0-17.5"
+      },
+      {
+        "parametro": "Leucocitos",
+        "valor": 4.3,
+        "unidad": "10^3/uL",
+        "rango_referencia": "4.0-11.0"
+      },
+      {
+        "parametro": "Plaquetas",
+        "valor": 375.3,
+        "unidad": "10^3/uL",
+        "rango_referencia": "150-400"
+      }
+    ],
+    "updated_at": "2026-05-28T11:00:00"
+  },
+  {
+    "id_analisis": "AN-0006",
+    "id_paciente": 5,
+    "id_cita": null,
+    "fecha_toma": "2026-04-01T10:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "Laboratorio Central Madrid",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 3.7,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 2.0,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-04-02T10:00:00"
+  },
+  {
+    "id_analisis": "AN-0007",
+    "id_paciente": 24,
+    "id_cita": null,
+    "fecha_toma": "2026-01-21T12:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "Analíticas Villa",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 0.9,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 0.8,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-01-22T12:00:00"
+  },
+  {
+    "id_analisis": "AN-0008",
+    "id_paciente": 6,
+    "id_cita": null,
+    "fecha_toma": "2026-03-12T09:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "Analíticas Villa",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 5.8,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 0.7,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-03-13T09:00:00"
+  },
+  {
+    "id_analisis": "AN-0009",
+    "id_paciente": 29,
+    "id_cita": 17,
+    "fecha_toma": "2026-10-22T10:00:00",
+    "tipo_analisis": "Hemograma",
+    "laboratorio": "Laboratorio Central Madrid",
+    "resultados": [
+      {
+        "parametro": "Hemoglobina",
+        "valor": 16.5,
+        "unidad": "g/dL",
+        "rango_referencia": "12.0-17.5"
+      },
+      {
+        "parametro": "Leucocitos",
+        "valor": 12.9,
+        "unidad": "10^3/uL",
+        "rango_referencia": "4.0-11.0"
+      },
+      {
+        "parametro": "Plaquetas",
+        "valor": 183.3,
+        "unidad": "10^3/uL",
+        "rango_referencia": "150-400"
+      }
+    ],
+    "updated_at": "2026-10-23T10:00:00"
+  },
+  {
+    "id_analisis": "AN-0010",
+    "id_paciente": 22,
+    "id_cita": 43,
+    "fecha_toma": "2026-08-16T10:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "Analíticas Villa",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 0.9,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": null,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-08-17T10:00:00"
+  },
+  {
+    "id_analisis": "AN-0011",
+    "id_paciente": 16,
+    "id_cita": null,
+    "fecha_toma": "2026-08-11T08:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "Analíticas Villa",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 0.9,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 1.5,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-08-12T08:00:00"
+  },
+  {
+    "id_analisis": "AN-0012",
+    "id_paciente": 23,
+    "id_cita": 43,
+    "fecha_toma": "2026-07-12T10:00:00",
+    "tipo_analisis": "Bioquímica",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "Glucosa",
+        "valor": 118.6,
+        "unidad": "mg/dL",
+        "rango_referencia": "70-100"
+      },
+      {
+        "parametro": "Colesterol total",
+        "valor": 149.1,
+        "unidad": "mg/dL",
+        "rango_referencia": "<200"
+      },
+      {
+        "parametro": "Creatinina",
+        "valor": 0.7,
+        "unidad": "mg/dL",
+        "rango_referencia": "0.6-1.2"
+      }
+    ],
+    "updated_at": "2026-07-13T10:00:00"
+  },
+  {
+    "id_analisis": "AN-0013",
+    "id_paciente": 14,
+    "id_cita": 50,
+    "fecha_toma": "2026-02-16T08:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 4.6,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 0.7,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-02-17T08:00:00"
+  },
+  {
+    "id_analisis": "AN-0014",
+    "id_paciente": 30,
+    "id_cita": 43,
+    "fecha_toma": "2026-02-16T12:00:00",
+    "tipo_analisis": "Bioquímica",
+    "laboratorio": "Laboratorio Central Madrid",
+    "resultados": [
+      {
+        "parametro": "Glucosa",
+        "valor": 111.8,
+        "unidad": "mg/dL",
+        "rango_referencia": "70-100"
+      },
+      {
+        "parametro": "Colesterol total",
+        "valor": 223.2,
+        "unidad": "mg/dL",
+        "rango_referencia": "<200"
+      },
+      {
+        "parametro": "Creatinina",
+        "valor": 0.7,
+        "unidad": "mg/dL",
+        "rango_referencia": "0.6-1.2"
+      }
+    ],
+    "updated_at": "2026-02-17T12:00:00"
+  },
+  {
+    "id_analisis": "AN-0015",
+    "id_paciente": 8,
+    "id_cita": 45,
+    "fecha_toma": "2026-10-30T10:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "Analíticas Villa",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 3.9,
+        "unidad": null,
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 1.3,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-10-31T10:00:00"
+  },
+  {
+    "id_analisis": "AN-0016",
+    "id_paciente": 9,
+    "id_cita": 46,
+    "fecha_toma": "2026-10-28T11:00:00",
+    "tipo_analisis": "Bioquímica",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "Glucosa",
+        "valor": 150.5,
+        "unidad": "mg/dL",
+        "rango_referencia": "70-100"
+      },
+      {
+        "parametro": "Colesterol total",
+        "valor": 218.2,
+        "unidad": "mg/dL",
+        "rango_referencia": "<200"
+      },
+      {
+        "parametro": "Creatinina",
+        "valor": 1.5,
+        "unidad": "mg/dL",
+        "rango_referencia": "0.6-1.2"
+      }
+    ],
+    "updated_at": "2026-10-29T11:00:00"
+  },
+  {
+    "id_analisis": "AN-0017",
+    "id_paciente": 1,
+    "id_cita": 19,
+    "fecha_toma": "2026-02-01T10:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "Analíticas Villa",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 4.8,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 1.7,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-02-02T10:00:00"
+  },
+  {
+    "id_analisis": "AN-0018",
+    "id_paciente": 2,
+    "id_cita": 19,
+    "fecha_toma": "2026-05-20T10:00:00",
+    "tipo_analisis": "Hemograma",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "Hemoglobina",
+        "valor": 12.8,
+        "unidad": "g/dL",
+        "rango_referencia": "12.0-17.5"
+      },
+      {
+        "parametro": "Leucocitos",
+        "valor": 12.4,
+        "unidad": "10^3/uL",
+        "rango_referencia": "4.0-11.0"
+      },
+      {
+        "parametro": "Plaquetas",
+        "valor": 296.2,
+        "unidad": "10^3/uL",
+        "rango_referencia": "150-400"
+      }
+    ],
+    "updated_at": "2026-05-21T10:00:00"
+  },
+  {
+    "id_analisis": "AN-0019",
+    "id_paciente": 14,
+    "id_cita": 30,
+    "fecha_toma": "2026-06-28T12:00:00",
+    "tipo_analisis": "Hemograma",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "Hemoglobina",
+        "valor": 13.0,
+        "unidad": "g/dL",
+        "rango_referencia": "12.0-17.5"
+      },
+      {
+        "parametro": "Leucocitos",
+        "valor": 5.1,
+        "unidad": "10^3/uL",
+        "rango_referencia": "4.0-11.0"
+      },
+      {
+        "parametro": "Plaquetas",
+        "valor": 155.7,
+        "unidad": "10^3/uL",
+        "rango_referencia": "150-400"
+      }
+    ],
+    "updated_at": "2026-06-29T12:00:00"
+  },
+  {
+    "id_analisis": "AN-0020",
+    "id_paciente": 26,
+    "id_cita": 56,
+    "fecha_toma": "2026-02-01T11:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "Analíticas Villa",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 1.4,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 0.9,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-02-02T11:00:00"
+  },
+  {
+    "id_analisis": "AN-0021",
+    "id_paciente": 12,
+    "id_cita": 37,
+    "fecha_toma": "2026-05-15T11:00:00",
+    "tipo_analisis": "Bioquímica",
+    "laboratorio": "Analíticas Villa",
+    "resultados": [
+      {
+        "parametro": "Glucosa",
+        "valor": 120.7,
+        "unidad": "mg/dl",
+        "rango_referencia": "70-100"
+      },
+      {
+        "parametro": "Colesterol total",
+        "valor": 163.2,
+        "unidad": "mg/dL",
+        "rango_referencia": "<200"
+      },
+      {
+        "parametro": "Creatinina",
+        "valor": 1.0,
+        "unidad": "mg/dL",
+        "rango_referencia": "0.6-1.2"
+      }
+    ],
+    "updated_at": "2026-05-16T11:00:00"
+  },
+  {
+    "id_analisis": "AN-0022",
+    "id_paciente": 16,
+    "id_cita": null,
+    "fecha_toma": "2026-07-05T11:00:00",
+    "tipo_analisis": "Bioquímica",
+    "laboratorio": "Laboratorio Central Madrid",
+    "resultados": [
+      {
+        "parametro": "Glucosa",
+        "valor": 129.5,
+        "unidad": "mg/dL",
+        "rango_referencia": "70-100"
+      },
+      {
+        "parametro": "Colesterol total",
+        "valor": 177.0,
+        "unidad": "mg/dL",
+        "rango_referencia": "<200"
+      },
+      {
+        "parametro": "Creatinina",
+        "valor": 1.4,
+        "unidad": "mg/dL",
+        "rango_referencia": "0.6-1.2"
+      }
+    ],
+    "updated_at": "2026-07-06T11:00:00"
+  },
+  {
+    "id_analisis": "AN-0023",
+    "id_paciente": 8,
+    "id_cita": null,
+    "fecha_toma": "2026-01-17T09:00:00",
+    "tipo_analisis": "Hemograma",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "Hemoglobina",
+        "valor": 17.3,
+        "unidad": "g/dL",
+        "rango_referencia": "12.0-17.5"
+      },
+      {
+        "parametro": "Leucocitos",
+        "valor": 11.3,
+        "unidad": "10^3/uL",
+        "rango_referencia": "4.0-11.0"
+      },
+      {
+        "parametro": "Plaquetas",
+        "valor": 187.7,
+        "unidad": "10^3/uL",
+        "rango_referencia": "150-400"
+      }
+    ],
+    "updated_at": "2026-01-18T09:00:00"
+  },
+  {
+    "id_analisis": "AN-0024",
+    "id_paciente": 22,
+    "id_cita": 33,
+    "fecha_toma": "2026-07-13T10:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "Laboratorio Central Madrid",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 1.9,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 2.2,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-07-14T10:00:00"
+  },
+  {
+    "id_analisis": "AN-0025",
+    "id_paciente": 5,
+    "id_cita": 24,
+    "fecha_toma": "2026-02-25T11:00:00",
+    "tipo_analisis": "Bioquímica",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "Glucosa",
+        "valor": 123.4,
+        "unidad": "mg/dL",
+        "rango_referencia": "70-100"
+      },
+      {
+        "parametro": "Colesterol total",
+        "valor": 148.5,
+        "unidad": "mg/dL",
+        "rango_referencia": "<200"
+      },
+      {
+        "parametro": "Creatinina",
+        "valor": 1.4,
+        "unidad": "mg/dL",
+        "rango_referencia": "0.6-1.2"
+      }
+    ],
+    "updated_at": "2026-02-26T11:00:00"
+  },
+  {
+    "id_analisis": "AN-0026",
+    "id_paciente": 8,
+    "id_cita": 17,
+    "fecha_toma": "2026-01-30T09:00:00",
+    "tipo_analisis": "Hemograma",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "Hemoglobina",
+        "valor": 13.2,
+        "unidad": "g/dL",
+        "rango_referencia": "12.0-17.5"
+      },
+      {
+        "parametro": "Leucocitos",
+        "valor": 8.2,
+        "unidad": "10^3/uL",
+        "rango_referencia": "4.0-11.0"
+      },
+      {
+        "parametro": "Plaquetas",
+        "valor": 268.0,
+        "unidad": "10^3/uL",
+        "rango_referencia": "150-400"
+      }
+    ],
+    "updated_at": "2026-01-31T09:00:00"
+  },
+  {
+    "id_analisis": "AN-0027",
+    "id_paciente": 11,
+    "id_cita": null,
+    "fecha_toma": "2026-02-24T10:00:00",
+    "tipo_analisis": "  hemograma",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "Hemoglobina",
+        "valor": 16.1,
+        "unidad": "g/dL",
+        "rango_referencia": "12.0-17.5"
+      },
+      {
+        "parametro": "Leucocitos",
+        "valor": 7.9,
+        "unidad": "10^3/uL",
+        "rango_referencia": "4.0-11.0"
+      },
+      {
+        "parametro": "Plaquetas",
+        "valor": 408.4,
+        "unidad": "10^3/uL",
+        "rango_referencia": "150-400"
+      }
+    ],
+    "updated_at": "2026-02-25T10:00:00"
+  },
+  {
+    "id_analisis": "AN-0028",
+    "id_paciente": 23,
+    "id_cita": 38,
+    "fecha_toma": "2026-05-14T10:00:00",
+    "tipo_analisis": "Bioquímica",
+    "laboratorio": "Analíticas Villa",
+    "resultados": [
+      {
+        "parametro": "Glucosa",
+        "valor": 124.4,
+        "unidad": "mg/dL",
+        "rango_referencia": "70-100"
+      },
+      {
+        "parametro": "Colesterol total",
+        "valor": 203.0,
+        "unidad": "mg/dL",
+        "rango_referencia": "<200"
+      },
+      {
+        "parametro": "Creatinina",
+        "valor": 0.7,
+        "unidad": "mg/dL",
+        "rango_referencia": "0.6-1.2"
+      }
+    ],
+    "updated_at": "2026-05-15T10:00:00"
+  },
+  {
+    "id_analisis": "AN-0029",
+    "id_paciente": 7,
+    "id_cita": 8,
+    "fecha_toma": "2026-09-02T09:00:00",
+    "tipo_analisis": "Bioquímica",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "Glucosa",
+        "valor": 93.2,
+        "unidad": "mg/dL",
+        "rango_referencia": "70-100"
+      },
+      {
+        "parametro": "Colesterol total",
+        "valor": 194.9,
+        "unidad": "mg/dL",
+        "rango_referencia": "<200"
+      },
+      {
+        "parametro": "Creatinina",
+        "valor": 0.7,
+        "unidad": "mg/dL",
+        "rango_referencia": "0.6-1.2"
+      }
+    ],
+    "updated_at": "2026-09-03T09:00:00"
+  },
+  {
+    "id_analisis": "AN-0030",
+    "id_paciente": 11,
+    "id_cita": null,
+    "fecha_toma": "2026-03-04T11:00:00",
+    "tipo_analisis": "Hemograma",
+    "laboratorio": "Laboratorio Central Madrid",
+    "resultados": [
+      {
+        "parametro": "Hemoglobina",
+        "valor": 15.3,
+        "unidad": "g/dL",
+        "rango_referencia": "12.0-17.5"
+      },
+      {
+        "parametro": "Leucocitos",
+        "valor": 11.3,
+        "unidad": "10^3/uL",
+        "rango_referencia": "4.0-11.0"
+      },
+      {
+        "parametro": "Plaquetas",
+        "valor": 167.5,
+        "unidad": "10^3/uL",
+        "rango_referencia": "150-400"
+      }
+    ],
+    "updated_at": "2026-03-05T11:00:00"
+  },
+  {
+    "id_analisis": "AN-0031",
+    "id_paciente": 3,
+    "id_cita": 47,
+    "fecha_toma": "2026-09-02T08:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 2.0,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 1.6,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-09-03T08:00:00"
+  },
+  {
+    "id_analisis": "AN-0032",
+    "id_paciente": 18,
+    "id_cita": 27,
+    "fecha_toma": "2026-05-01T11:00:00",
+    "tipo_analisis": "BIOQUIMICA",
+    "laboratorio": "Laboratorio Central Madrid",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 5.5,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 1.7,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-05-02T11:00:00"
+  },
+  {
+    "id_analisis": "AN-0033",
+    "id_paciente": 15,
+    "id_cita": 35,
+    "fecha_toma": "2026-01-13T12:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "Laboratorio Central Madrid",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 0.5,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 0.9,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-01-14T12:00:00"
+  },
+  {
+    "id_analisis": "AN-0034",
+    "id_paciente": 26,
+    "id_cita": null,
+    "fecha_toma": "2026-07-20T09:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 3.4,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 0.7,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-07-21T09:00:00"
+  },
+  {
+    "id_analisis": "AN-0035",
+    "id_paciente": 18,
+    "id_cita": 42,
+    "fecha_toma": "2026-08-22T11:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "Laboratorio Central Madrid",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 0.4,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 1.3,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-08-23T11:00:00"
+  },
+  {
+    "id_analisis": "AN-0036",
+    "id_paciente": 7,
+    "id_cita": 14,
+    "fecha_toma": "2026-06-16T10:00:00",
+    "tipo_analisis": "Bioquímica",
+    "laboratorio": "Analíticas Villa",
+    "resultados": [],
+    "updated_at": "2026-06-17T10:00:00"
+  },
+  {
+    "id_analisis": "AN-0037",
+    "id_paciente": 25,
+    "id_cita": 46,
+    "fecha_toma": "2026-03-18T09:00:00",
+    "tipo_analisis": "Bioquímica",
+    "laboratorio": "Laboratorio Central Madrid",
+    "resultados": [
+      {
+        "parametro": "Glucosa",
+        "valor": 73.1,
+        "unidad": "mg/dL",
+        "rango_referencia": "70-100"
+      },
+      {
+        "parametro": "Colesterol total",
+        "valor": 235.2,
+        "unidad": "mg/dL",
+        "rango_referencia": "<200"
+      },
+      {
+        "parametro": "Creatinina",
+        "valor": 1.6,
+        "unidad": "mg/dL",
+        "rango_referencia": "0.6-1.2"
+      }
+    ],
+    "updated_at": "2026-03-19T09:00:00"
+  },
+  {
+    "id_analisis": "AN-0038",
+    "id_paciente": 3,
+    "id_cita": 60,
+    "fecha_toma": "2026-10-08T11:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "Analíticas Villa",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 0.4,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 1.7,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-10-09T11:00:00"
+  },
+  {
+    "id_analisis": "AN-0039",
+    "id_paciente": 20,
+    "id_cita": 41,
+    "fecha_toma": "2026-02-01T11:00:00",
+    "tipo_analisis": "Bioquímica",
+    "laboratorio": "Analíticas Villa",
+    "resultados": [
+      {
+        "parametro": "Glucosa",
+        "valor": 142.4,
+        "unidad": "mg/dL",
+        "rango_referencia": "70-100"
+      },
+      {
+        "parametro": "Colesterol total",
+        "valor": 242.5,
+        "unidad": "mg/dL",
+        "rango_referencia": "<200"
+      },
+      {
+        "parametro": "Creatinina",
+        "valor": 0.9,
+        "unidad": "mg/dL",
+        "rango_referencia": "0.6-1.2"
+      }
+    ],
+    "updated_at": "2026-02-02T11:00:00"
+  },
+  {
+    "id_analisis": "AN-0040",
+    "id_paciente": 1,
+    "id_cita": 47,
+    "fecha_toma": "2026-10-08T08:00:00",
+    "tipo_analisis": "Bioquímica",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "Glucosa",
+        "valor": 174.2,
+        "unidad": "mg/dL",
+        "rango_referencia": "70-100"
+      },
+      {
+        "parametro": "Colesterol total",
+        "valor": 267.3,
+        "unidad": "mg/dL",
+        "rango_referencia": "<200"
+      },
+      {
+        "parametro": "Creatinina",
+        "valor": 0.7,
+        "unidad": "mg/dL",
+        "rango_referencia": "0.6-1.2"
+      }
+    ],
+    "updated_at": "2026-10-09T08:00:00"
+  },
+  {
+    "id_analisis": "AN-0041",
+    "id_paciente": 888,
+    "id_cita": 1,
+    "fecha_toma": "2026-03-12T09:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "Analíticas Villa",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 4.6,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 1.3,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-03-13T09:00:00"
+  },
+  {
+    "id_analisis": "AN-0042",
+    "id_paciente": 15,
+    "id_cita": 55,
+    "fecha_toma": "2026-03-17T11:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 5.6,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 2.1,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-03-18T11:00:00"
+  },
+  {
+    "id_analisis": "AN-0043",
+    "id_paciente": 5,
+    "id_cita": 28,
+    "fecha_toma": "2026-01-14T08:00:00",
+    "tipo_analisis": "Bioquímica",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "Glucosa",
+        "valor": 126.9,
+        "unidad": "mg/dL",
+        "rango_referencia": "70-100"
+      },
+      {
+        "parametro": "Colesterol total",
+        "valor": 160.1,
+        "unidad": "mg/dL",
+        "rango_referencia": "<200"
+      },
+      {
+        "parametro": "Creatinina",
+        "valor": 1.0,
+        "unidad": "mg/dL",
+        "rango_referencia": "0.6-1.2"
+      }
+    ],
+    "updated_at": "2026-01-15T08:00:00"
+  },
+  {
+    "id_analisis": "AN-0044",
+    "id_paciente": 13,
+    "id_cita": null,
+    "fecha_toma": "2026-01-10T12:00:00",
+    "tipo_analisis": "Bioquímica",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "Glucosa",
+        "valor": 116.0,
+        "unidad": "mg/dL",
+        "rango_referencia": "70-100"
+      },
+      {
+        "parametro": "Colesterol total",
+        "valor": 210.0,
+        "unidad": "mg/dL",
+        "rango_referencia": "<200"
+      },
+      {
+        "parametro": "Creatinina",
+        "valor": 1.0,
+        "unidad": "mg/dL",
+        "rango_referencia": "0.6-1.2"
+      }
+    ],
+    "updated_at": "2026-01-11T12:00:00"
+  },
+  {
+    "id_analisis": "AN-0045",
+    "id_paciente": 3,
+    "id_cita": null,
+    "fecha_toma": "2026-13-40T00:00:00",
+    "tipo_analisis": "Bioquímica",
+    "laboratorio": "Analíticas Villa",
+    "resultados": [
+      {
+        "parametro": "Glucosa",
+        "valor": 121.5,
+        "unidad": "mg/dL",
+        "rango_referencia": "70-100"
+      },
+      {
+        "parametro": "Colesterol total",
+        "valor": 145.1,
+        "unidad": "mg/dL",
+        "rango_referencia": "<200"
+      },
+      {
+        "parametro": "Creatinina",
+        "valor": 0.7,
+        "unidad": "mg/dL",
+        "rango_referencia": "0.6-1.2"
+      }
+    ],
+    "updated_at": "2026-08-24T11:00:00"
+  },
+  {
+    "id_analisis": "AN-0046",
+    "id_paciente": 27,
+    "id_cita": null,
+    "fecha_toma": "2026-08-11T08:00:00",
+    "tipo_analisis": "Bioquímica",
+    "laboratorio": "Laboratorio Central Madrid",
+    "resultados": [
+      {
+        "parametro": "Glucosa",
+        "valor": 171.7,
+        "unidad": "mg/dL",
+        "rango_referencia": "70-100"
+      },
+      {
+        "parametro": "Colesterol total",
+        "valor": 228.8,
+        "unidad": "mg/dL",
+        "rango_referencia": "<200"
+      },
+      {
+        "parametro": "Creatinina",
+        "valor": 1.4,
+        "unidad": "mg/dL",
+        "rango_referencia": "0.6-1.2"
+      }
+    ],
+    "updated_at": "2026-08-12T08:00:00"
+  },
+  {
+    "id_analisis": "AN-0047",
+    "id_paciente": 3,
+    "id_cita": 29,
+    "fecha_toma": "2026-08-28T09:00:00",
+    "tipo_analisis": "Bioquímica",
+    "laboratorio": "Laboratorio Central Madrid",
+    "resultados": [
+      {
+        "parametro": "Glucosa",
+        "valor": 119.5,
+        "unidad": "mg/dL",
+        "rango_referencia": "70-100"
+      },
+      {
+        "parametro": "Colesterol total",
+        "valor": 182.0,
+        "unidad": "mg/dL",
+        "rango_referencia": "<200"
+      },
+      {
+        "parametro": "Creatinina",
+        "valor": 1.0,
+        "unidad": "mg/dL",
+        "rango_referencia": "0.6-1.2"
+      }
+    ],
+    "updated_at": "2026-08-29T09:00:00"
+  },
+  {
+    "id_analisis": "AN-0048",
+    "id_paciente": 23,
+    "id_cita": null,
+    "fecha_toma": "2026-10-31T08:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 1.7,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 1.8,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-11-01T08:00:00"
+  },
+  {
+    "id_analisis": "AN-0049",
+    "id_paciente": 29,
+    "id_cita": 53,
+    "fecha_toma": "2026-03-09T10:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "Analíticas Villa",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 5.2,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 1.5,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-03-10T10:00:00"
+  },
+  {
+    "id_analisis": "AN-0050",
+    "id_paciente": 23,
+    "id_cita": 27,
+    "fecha_toma": "2026-09-25T12:00:00",
+    "tipo_analisis": "Hemograma",
+    "laboratorio": "LabSalud Norte",
+    "resultados": [
+      {
+        "parametro": "Hemoglobina",
+        "valor": 11.3,
+        "unidad": "g/dL",
+        "rango_referencia": "12.0-17.5"
+      },
+      {
+        "parametro": "Leucocitos",
+        "valor": 9.7,
+        "unidad": "10^3/uL",
+        "rango_referencia": "4.0-11.0"
+      },
+      {
+        "parametro": "Plaquetas",
+        "valor": 200.8,
+        "unidad": "10^3/uL",
+        "rango_referencia": "150-400"
+      }
+    ],
+    "updated_at": "2026-09-26T12:00:00"
+  },
+  {
+    "id_analisis": "AN-0008",
+    "id_paciente": 6,
+    "id_cita": null,
+    "fecha_toma": "2026-03-12T09:00:00",
+    "tipo_analisis": "Perfil tiroideo",
+    "laboratorio": "Analíticas Villa",
+    "resultados": [
+      {
+        "parametro": "TSH",
+        "valor": 6.2,
+        "unidad": "mUI/L",
+        "rango_referencia": "0.4-4.0"
+      },
+      {
+        "parametro": "T4 libre",
+        "valor": 0.7,
+        "unidad": "ng/dL",
+        "rango_referencia": "0.8-1.8"
+      }
+    ],
+    "updated_at": "2026-12-01T09:00:00"
+  }
+]

@@ -1,0 +1,62 @@
+id_cita,id_paciente,fecha_cita,especialidad,medico,motivo,estado_cita,duracion_min,updated_at
+1,15,2026-08-11 10:00,Dermatología,Dra. Elena Vidal,Revisión anual,Realizada,30,2026-08-07 10:00:00
+2,14,2026-07-06 12:00,Medicina General,Dra. Ana Beltrán,Consulta preventiva,Realizada,45,2026-07-04 12:00:00
+3,30,2026-04-05 10:30,Medicina General,Dra. Ana Beltrán,Primera visita,No presentado,45,2026-04-03 10:30:00
+4,4,2026-08-19 08:30,MEDICINA GENERAL,Dra. Ana Beltrán,Primera visita,Realizada,30,2026-08-09 08:30:00
+5,21,2026-01-23 11:30,Cardiología,Dra. Marta Gil,Primera visita,Realizada,20,2026-01-20 11:30:00
+6,8,2026-08-05 10:00,Ginecología,,Lesión de rodilla,Realizada,45,2026-07-27 10:00:00
+7,15,2026-02-10 12:30,Pediatría,Dra. Carmen Ortega,Erupción cutánea,Cancelada,30,2026-02-05 12:30:00
+8,10,2026-02-24 09:00,Ginecología,Dra. Sofía Navarro,Erupción cutánea,No presentado,30,2026-02-16 09:00:00
+9,28,2026-05-04 14:30,  Dermatología ,Dra. Elena Vidal,Dolor lumbar,Cancelada,45,2026-04-25 14:30:00
+10,23,21/03/2026 08:30,Dermatología,Dra. Elena Vidal,Primera visita,Programada,30,2026-03-20 08:30:00
+11,16,2026-08-04 10:00,Pediatría,Dr. Javier Moreno,Consulta preventiva,Programada,15,2026-07-25 10:00:00
+12,6,2026-08-01 10:30,cardiologia,Dr. Javier Moreno,Seguimiento tratamiento,Realizada,45,2026-07-30 10:30:00
+13,17,2026-04-11 10:00,Ginecología,Dra. Sofía Navarro,Dolor torácico,Cancelada,45,2026-04-02 10:00:00
+14,11,2026-02-03 13:30,Medicina General,Dra. Ana Beltrán,Control tensión,Realizada,30,2026-01-24 13:30:00
+15,19,2026-09-24 15:30,Traumatología,Dr. Pablo Serrano,,Realizada,30,2026-09-23 15:30:00
+16,8,2026-01-11 11:30,Dermatología,Dra. Elena Vidal,Resultados de análisis,Realizada,20,2026-01-07 11:30:00
+17,16,2026-09-25 08:00,Ginecología,Dra. Sofía Navarro,Resultados de análisis,Realizada,15,2026-09-18 08:00:00
+18,26,2026-07-18 10:30,PEDIATRÍA,Dr. Javier Moreno,Erupción cutánea,No presentado,15,2026-07-14 10:30:00
+19,6,2026-09-18 08:00,Ginecología,Dra. Sofía Navarro,Consulta preventiva,Realizada,15,2026-09-10 08:00:00
+20,25,2026-06-03 13:00,Pediatría,Dr. Javier Moreno,Erupción cutánea,Realizada,-30,2026-05-24 13:00:00
+21,6,2026-08-25 12:00,Medicina General,Dra. Ana Beltrán,Control tensión,Realizada,45,2026-08-20 12:00:00
+22,16,2026-04-12 15:00,Traumatología,Dr. Pablo Serrano,Lesión de rodilla,Realizada,20,2026-04-08 15:00:00
+23,20,2026-07-21 13:00,Ginecología,,Lesión de rodilla,Realizada,45,2026-07-12 13:00:00
+24,27,2026-05-06 12:00,Pediatría,Dra. Carmen Ortega,Control tensión,Realizada,45,2026-05-03 12:00:00
+25,18,2026-01-30 12:00,Medicina General,Dr. Raúl Castillo,Dolor lumbar,Programada,30,2026-01-20 12:00:00
+26,12,2026-01-29 15:00,  Ginecología ,Dra. Sofía Navarro,Consulta preventiva,Realizada,15,2026-01-20 15:00:00
+27,11,2026-03-17 10:30,Medicina General,Dra. Ana Beltrán,Dolor lumbar,Realizada,45,2026-03-12 10:30:00
+28,2,2026-05-23 12:00,Ginecología,Dra. Sofía Navarro,Seguimiento tratamiento,realizada ,20,2026-05-16 12:00:00
+29,17,2026-10-06 09:00,Ginecología,Dra. Sofía Navarro,Lesión de rodilla,Cancelada,20,2026-10-05 09:00:00
+30,5,2026-04-10 09:00,Cardiología,Dra. Marta Gil,Revisión anual,No presentado,30,2026-04-09 09:00:00
+31,26,2026-01-12 10:00,Traumatologia,Dra. Elena Vidal,Resultados de análisis,Cancelada,30,2026-01-02 10:00:00
+32,24,2026-08-07 10:30,Traumatología,Dra. Lucía Prieto,Resultados de análisis,Programada,20,2026-07-28 10:30:00
+33,29,2026-02-10 16:00,Cardiología,Dr. Alberto Ruiz,Consulta preventiva,Realizada,15,2026-02-09 16:00:00
+34,1,15-04-2026,Cardiología,Dra. Marta Gil,Control tensión,Realizada,20,2026-04-12 09:30:00
+35,10,2026-02-05 15:30,Cardiología,Dr. Alberto Ruiz,Erupción cutánea,Programada,45,2026-02-02 15:30:00
+36,19,2026-02-18 12:30,Pediatría,Dra. Carmen Ortega,Consulta preventiva,Cancelada,15,2026-02-16 12:30:00
+37,22,2026-06-07 15:30,Medicina General,Dra. Ana Beltrán,Lesión de rodilla,CANCELADA,15,2026-05-30 15:30:00
+38,12,2026-08-25 12:00,Medicina General,Dra. Ana Beltrán,Dolor lumbar,Realizada,15,2026-08-21 12:00:00
+39,7,2026-09-04 12:00,Medicina General,Dr. Raúl Castillo,Erupción cutánea,Realizada,30,2026-09-02 12:00:00
+40,19,2026-03-11 08:30,Traumatología,Dra. Lucía Prieto,Resultados de análisis,Realizada,30,2026-03-01 08:30:00
+41,24,2026-01-24 09:30,Medicina General,Dr. Raúl Castillo,Dolor torácico,No presentado,45,2026-01-15 09:30:00
+42,2,2026-09-27 13:00,CARDIOLOGÍA,Dra. Marta Gil,Lesión de rodilla,No presentado,20,2026-09-20 13:00:00
+43,14,2026-01-27 10:00,Pediatría,Dra. Carmen Ortega,Erupción cutánea,Realizada,30,2026-01-18 10:00:00
+44,12,2026-07-17 10:30,Pediatría,Dr. Javier Moreno,Lesión de rodilla,Programada,30,2026-07-14 10:30:00
+45,9,2026-03-30 15:00,Ginecología,Dra. Sofía Navarro,Revisión anual,Programada,,2026-03-26 15:00:00
+46,29,2026-06-16 14:00,Ginecología,Dra. Sofía Navarro,Consulta preventiva,No presentado,15,2026-06-13 14:00:00
+47,15,2026-02-18 13:30,Cardiología,Dra. Marta Gil,Consulta preventiva,Realizada,15,2026-02-13 13:30:00
+48,8,2026-06-18 09:30,Medicina General,Dra. Ana Beltrán,Resultados de análisis,Realizada,15,2026-06-14 09:30:00
+49,9,2026-01-06 13:30,Ginecología,,Lesión de rodilla,Realizada,45,2025-12-29 13:30:00
+50,7,2026-06-07 13:30,Medicina General,Dra. Ana Beltrán,Dolor lumbar,Realizada,30,2026-06-04 13:30:00
+51,29,2026-09-11 10:00,Ginecología,Dra. Sofía Navarro,Lesión de rodilla,Realizada,45,2026-09-01 10:00:00
+52,15,2026-03-31 14:00,Ginecología,Dra. Sofía Navarro,Dolor torácico,No presentado,30,2026-03-22 14:00:00
+53,999,2026-10-31 08:30,Medicina General,Dra. Ana Beltrán,Consulta preventiva,Realizada,30,2026-10-23 08:30:00
+54,17,2026-03-11 14:30,Traumatología,Dr. Pablo Serrano,Consulta preventiva,Realizada,30,2026-03-09 14:30:00
+55,29,2026-10-19 08:30,Ginecología,Dra. Sofía Navarro,Seguimiento tratamiento,Realizada,30,2026-10-16 08:30:00
+56,6,2026-09-12 14:30,Traumatología,Dra. Lucía Prieto,Resultados de análisis,Realizada,15,2026-09-06 14:30:00
+57,23,2026-06-19 09:00,Pediatría,Dr. Javier Moreno,Erupción cutánea,Realizada,15,2026-06-15 09:00:00
+58,15,2026-10-23 14:00,Medicina General,Dr. Raúl Castillo,Seguimiento tratamiento,No presentado,45,2026-10-14 14:00:00
+59,9,2026-06-27 14:30,Traumatología,Dra. Lucía Prieto,Dolor torácico,Programada,20,2026-06-23 14:30:00
+60,10,2026-02-28 12:30,Ginecología,Dra. Sofía Navarro,Dolor lumbar,No presentado,30,2026-02-19 12:30:00
+7,15,2026-02-10 12:30,Pediatría,Dra. Carmen Ortega,Erupción cutánea,Cancelada,30,2026-02-07 12:30:00
