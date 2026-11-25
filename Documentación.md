@@ -65,14 +65,15 @@ Respecto a qué campos contiene y sus características especiales, se encuentran
 
 | Campo | Por qué existe |
 |---|---|
-| `id_analisis` | Identificador único (formato `AN-0001`, como lo daría un sistema externo, distinto del entero de las otras fuentes). |
-| `id_paciente` | Une con Pacientes. |
-| `id_cita` | Puede ser `null`, porque no todo análisis sale de una cita. |
-| `fecha_toma` | Fecha y hora de la extracción, en formato ISO. |
-| `tipo_analisis` | Hemograma, Bioquímica o Perfil tiroideo. |
-| `laboratorio` | Procedencia del resultado. |
-| `resultados[]` | Lista anidada con `parametro`, `valor`, `unidad` y `rango_referencia`. |
-| `updated_at` | Para la carga incremental. |
+| `id_cita` | Identificador único de la cita médica (referenciado desde Facturación como `id_cita`). |
+| `id_paciente` | Une con `Pacientes.id_paciente` para vincular la cita con el paciente. |
+| `fecha_cita` | Fecha y hora programada de la cita médica. |
+| `especialidad` | Especialidad médica de la consulta (útil para segmentación clínica y análisis de negocio). |
+| `medico` | Profesional sanitario asignado a la cita. |
+| `motivo` | Motivo o descripción de la consulta indicada en la cita. |
+| `estado_cita` | Estado de la cita (p. ej., programada, completada, cancelada), útil para filtrar o analizar en capas posteriores. |
+| `duracion_min` | Duración prevista o real de la cita en minutos. |
+| `updated_at` | Fecha y hora de última modificación para realizar cargas incrementales. |
 
 El archivo CSV se llama `citas_medicas.csv` y puede encontrarse en este mismo repositorio dentro de la carpeta `Fuente2_CitasMedicas`.
 
@@ -118,7 +119,7 @@ El archivo JSON se llama `analisis_clinicos.json` y puede encontrarse en este mi
 
 La tabla de facturación es sobre la misma base de datos en local que en la fase 1: "HospitalVillaSalud".
 
-El siguiente código muestra la creación de la tabla "Pacientes" con sus campos y restricciones.
+El siguiente código muestra la creación de la tabla "Facturas" con sus campos y restricciones.
 
 ``` sql
 GO 
@@ -149,7 +150,7 @@ Algunos campos que considero interesante explicar de donde provienen, qué conti
 
 - `estado_pago` no es un campo que permita texto libre. Hay tres estados permitidos: Pendiente, Pagada, Anulada.
 
-- `fecha_pago` y "método_pago" admite nulos mientras el pago esté pendiente.
+- `fecha_pago` y "metodo_pago" admite nulos mientras el pago esté pendiente.
 
 Una vez generada la estructura de los datos vamos a generar un conjunto de estos con los que poder trabajar en las fases posteriores. Para ello se ha seguido los mismos mecanismos que en con las fuentes anteriores.
 
