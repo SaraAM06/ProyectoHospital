@@ -153,7 +153,24 @@ Algunos campos que considero interesante explicar de donde provienen, qué conti
 
 Una vez generada la estructura de los datos vamos a generar un conjunto de estos con los que poder trabajar en las fases posteriores:
 
+## Preparar el entorno en Databricks
 
+Una vez creadas y estudiadas las diversas fuentes de datos, comenzamos a trabajar sobre los datos. Para ello nos dirigimos a Databricks y comenzamos a preparar el entorno. Primero creamos un catalog llamado: `hospital_villa_salud`.
 
+![crear catalog](Imagenes/create_catalog.png)
 
+Dentro de éste creamos los tres schemas indispensables para el modelo medallón: bronze, silver y gold.
 
+![crear schemas](Imagenes/create_shemas.png)
+
+## Capa Bronze
+
+Dentro del schema `bronze` creamos el volume `landing` y creamos los distintos directorios necesarios:
+
+![crear directorios](Imagenes/crear_directorios_volume.png)
+
+Dentro de la carpeta `analisis` y `citas` subimos manualmente los archivos `citas_medicas.csv` y `analisis_clinicos.json`.
+
+![upload json](Imagenes/upload_json.png)
+
+![upload csv](Imagenes/upload_csv.png)
