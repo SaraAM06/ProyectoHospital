@@ -1,62 +1,307 @@
 id_cita,id_paciente,fecha_cita,especialidad,medico,motivo,estado_cita,duracion_min,updated_at
-1,15,2026-08-11 10:00,Dermatología,Dra. Elena Vidal,Revisión anual,Realizada,30,2026-08-07 10:00:00
-2,14,2026-07-06 12:00,Medicina General,Dra. Ana Beltrán,Consulta preventiva,Realizada,45,2026-07-04 12:00:00
-3,30,2026-04-05 10:30,Medicina General,Dra. Ana Beltrán,Primera visita,No presentado,45,2026-04-03 10:30:00
-4,4,2026-08-19 08:30,MEDICINA GENERAL,Dra. Ana Beltrán,Primera visita,Realizada,30,2026-08-09 08:30:00
-5,21,2026-01-23 11:30,Cardiología,Dra. Marta Gil,Primera visita,Realizada,20,2026-01-20 11:30:00
-6,8,2026-08-05 10:00,Ginecología,,Lesión de rodilla,Realizada,45,2026-07-27 10:00:00
-7,15,2026-02-10 12:30,Pediatría,Dra. Carmen Ortega,Erupción cutánea,Cancelada,30,2026-02-05 12:30:00
-8,10,2026-02-24 09:00,Ginecología,Dra. Sofía Navarro,Erupción cutánea,No presentado,30,2026-02-16 09:00:00
-9,28,2026-05-04 14:30,  Dermatología ,Dra. Elena Vidal,Dolor lumbar,Cancelada,45,2026-04-25 14:30:00
-10,23,21/03/2026 08:30,Dermatología,Dra. Elena Vidal,Primera visita,Programada,30,2026-03-20 08:30:00
-11,16,2026-08-04 10:00,Pediatría,Dr. Javier Moreno,Consulta preventiva,Programada,15,2026-07-25 10:00:00
-12,6,2026-08-01 10:30,cardiologia,Dr. Javier Moreno,Seguimiento tratamiento,Realizada,45,2026-07-30 10:30:00
-13,17,2026-04-11 10:00,Ginecología,Dra. Sofía Navarro,Dolor torácico,Cancelada,45,2026-04-02 10:00:00
-14,11,2026-02-03 13:30,Medicina General,Dra. Ana Beltrán,Control tensión,Realizada,30,2026-01-24 13:30:00
-15,19,2026-09-24 15:30,Traumatología,Dr. Pablo Serrano,,Realizada,30,2026-09-23 15:30:00
-16,8,2026-01-11 11:30,Dermatología,Dra. Elena Vidal,Resultados de análisis,Realizada,20,2026-01-07 11:30:00
-17,16,2026-09-25 08:00,Ginecología,Dra. Sofía Navarro,Resultados de análisis,Realizada,15,2026-09-18 08:00:00
-18,26,2026-07-18 10:30,PEDIATRÍA,Dr. Javier Moreno,Erupción cutánea,No presentado,15,2026-07-14 10:30:00
-19,6,2026-09-18 08:00,Ginecología,Dra. Sofía Navarro,Consulta preventiva,Realizada,15,2026-09-10 08:00:00
-20,25,2026-06-03 13:00,Pediatría,Dr. Javier Moreno,Erupción cutánea,Realizada,-30,2026-05-24 13:00:00
-21,6,2026-08-25 12:00,Medicina General,Dra. Ana Beltrán,Control tensión,Realizada,45,2026-08-20 12:00:00
-22,16,2026-04-12 15:00,Traumatología,Dr. Pablo Serrano,Lesión de rodilla,Realizada,20,2026-04-08 15:00:00
-23,20,2026-07-21 13:00,Ginecología,,Lesión de rodilla,Realizada,45,2026-07-12 13:00:00
-24,27,2026-05-06 12:00,Pediatría,Dra. Carmen Ortega,Control tensión,Realizada,45,2026-05-03 12:00:00
-25,18,2026-01-30 12:00,Medicina General,Dr. Raúl Castillo,Dolor lumbar,Programada,30,2026-01-20 12:00:00
-26,12,2026-01-29 15:00,  Ginecología ,Dra. Sofía Navarro,Consulta preventiva,Realizada,15,2026-01-20 15:00:00
-27,11,2026-03-17 10:30,Medicina General,Dra. Ana Beltrán,Dolor lumbar,Realizada,45,2026-03-12 10:30:00
-28,2,2026-05-23 12:00,Ginecología,Dra. Sofía Navarro,Seguimiento tratamiento,realizada ,20,2026-05-16 12:00:00
-29,17,2026-10-06 09:00,Ginecología,Dra. Sofía Navarro,Lesión de rodilla,Cancelada,20,2026-10-05 09:00:00
-30,5,2026-04-10 09:00,Cardiología,Dra. Marta Gil,Revisión anual,No presentado,30,2026-04-09 09:00:00
-31,26,2026-01-12 10:00,Traumatologia,Dra. Elena Vidal,Resultados de análisis,Cancelada,30,2026-01-02 10:00:00
-32,24,2026-08-07 10:30,Traumatología,Dra. Lucía Prieto,Resultados de análisis,Programada,20,2026-07-28 10:30:00
-33,29,2026-02-10 16:00,Cardiología,Dr. Alberto Ruiz,Consulta preventiva,Realizada,15,2026-02-09 16:00:00
-34,1,15-04-2026,Cardiología,Dra. Marta Gil,Control tensión,Realizada,20,2026-04-12 09:30:00
-35,10,2026-02-05 15:30,Cardiología,Dr. Alberto Ruiz,Erupción cutánea,Programada,45,2026-02-02 15:30:00
-36,19,2026-02-18 12:30,Pediatría,Dra. Carmen Ortega,Consulta preventiva,Cancelada,15,2026-02-16 12:30:00
-37,22,2026-06-07 15:30,Medicina General,Dra. Ana Beltrán,Lesión de rodilla,CANCELADA,15,2026-05-30 15:30:00
-38,12,2026-08-25 12:00,Medicina General,Dra. Ana Beltrán,Dolor lumbar,Realizada,15,2026-08-21 12:00:00
-39,7,2026-09-04 12:00,Medicina General,Dr. Raúl Castillo,Erupción cutánea,Realizada,30,2026-09-02 12:00:00
-40,19,2026-03-11 08:30,Traumatología,Dra. Lucía Prieto,Resultados de análisis,Realizada,30,2026-03-01 08:30:00
-41,24,2026-01-24 09:30,Medicina General,Dr. Raúl Castillo,Dolor torácico,No presentado,45,2026-01-15 09:30:00
-42,2,2026-09-27 13:00,CARDIOLOGÍA,Dra. Marta Gil,Lesión de rodilla,No presentado,20,2026-09-20 13:00:00
-43,14,2026-01-27 10:00,Pediatría,Dra. Carmen Ortega,Erupción cutánea,Realizada,30,2026-01-18 10:00:00
-44,12,2026-07-17 10:30,Pediatría,Dr. Javier Moreno,Lesión de rodilla,Programada,30,2026-07-14 10:30:00
-45,9,2026-03-30 15:00,Ginecología,Dra. Sofía Navarro,Revisión anual,Programada,,2026-03-26 15:00:00
-46,29,2026-06-16 14:00,Ginecología,Dra. Sofía Navarro,Consulta preventiva,No presentado,15,2026-06-13 14:00:00
-47,15,2026-02-18 13:30,Cardiología,Dra. Marta Gil,Consulta preventiva,Realizada,15,2026-02-13 13:30:00
-48,8,2026-06-18 09:30,Medicina General,Dra. Ana Beltrán,Resultados de análisis,Realizada,15,2026-06-14 09:30:00
-49,9,2026-01-06 13:30,Ginecología,,Lesión de rodilla,Realizada,45,2025-12-29 13:30:00
-50,7,2026-06-07 13:30,Medicina General,Dra. Ana Beltrán,Dolor lumbar,Realizada,30,2026-06-04 13:30:00
-51,29,2026-09-11 10:00,Ginecología,Dra. Sofía Navarro,Lesión de rodilla,Realizada,45,2026-09-01 10:00:00
-52,15,2026-03-31 14:00,Ginecología,Dra. Sofía Navarro,Dolor torácico,No presentado,30,2026-03-22 14:00:00
-53,999,2026-10-31 08:30,Medicina General,Dra. Ana Beltrán,Consulta preventiva,Realizada,30,2026-10-23 08:30:00
-54,17,2026-03-11 14:30,Traumatología,Dr. Pablo Serrano,Consulta preventiva,Realizada,30,2026-03-09 14:30:00
-55,29,2026-10-19 08:30,Ginecología,Dra. Sofía Navarro,Seguimiento tratamiento,Realizada,30,2026-10-16 08:30:00
-56,6,2026-09-12 14:30,Traumatología,Dra. Lucía Prieto,Resultados de análisis,Realizada,15,2026-09-06 14:30:00
-57,23,2026-06-19 09:00,Pediatría,Dr. Javier Moreno,Erupción cutánea,Realizada,15,2026-06-15 09:00:00
-58,15,2026-10-23 14:00,Medicina General,Dr. Raúl Castillo,Seguimiento tratamiento,No presentado,45,2026-10-14 14:00:00
-59,9,2026-06-27 14:30,Traumatología,Dra. Lucía Prieto,Dolor torácico,Programada,20,2026-06-23 14:30:00
-60,10,2026-02-28 12:30,Ginecología,Dra. Sofía Navarro,Dolor lumbar,No presentado,30,2026-02-19 12:30:00
-7,15,2026-02-10 12:30,Pediatría,Dra. Carmen Ortega,Erupción cutánea,Cancelada,30,2026-02-07 12:30:00
+1,41,2026-03-17 11:30,Traumatología,Dr. Pablo Serrano,Revisión de fractura,Realizada,30,2026-03-17 12:15:00
+2,498,2026-08-03 14:30,Traumatología,Dr. Pablo Serrano,Dolor lumbar,Realizada,15,2026-08-03 15:07:00
+3,44,2026-10-26 16:00,Ginecología,Dra. Sofía Navarro,,Realizada,30,2026-10-26 17:26:00
+4,591,2026-02-17 08:30,Traumatología,Dra. Lucía Prieto,Lesión de rodilla,Realizada,20,2026-02-17 10:20:00
+5,246,2026-08-05 10:00,Medicina General,Dra. Ana Beltrán,Resultados de análisis,Realizada,45,2026-08-05 11:27:00
+6,460,2026-02-10 12:30,Ginecología,Dra. Sofía Navarro,Planificación familiar,Realizada,30,2026-02-10 13:57:00
+7,318,2026-02-23 15:30,Medicina General,Dra. Ana Beltrán,Seguimiento tratamiento,Realizada,20,2026-02-23 16:12:00
+8,442,2026-10-08 14:30,Medicina General,Dra. Ana Beltrán,Primera visita,Realizada,15,2026-10-08 16:03:00
+9,423,2026-07-13 14:30,Cardiología,Dr. Alberto Ruiz,Palpitaciones,Realizada,20,2026-07-13 16:03:00
+10,184,2026-07-27 14:30,Medicina General,Dr. Raúl Castillo,Primera visita,Realizada,15,2026-07-27 15:52:00
+11,138,2026-07-10 08:30,Medicina General,Dr. Raúl Castillo,Revisión anual,Realizada,45,2026-07-10 09:24:00
+12,321,2026-09-18 08:30,Pediatría,Dra. Carmen Ortega,Fiebre,Realizada,30,2026-09-18 10:16:00
+13,192,2026-03-16 16:00,Medicina General,Dr. Raúl Castillo,Revisión anual,Realizada,30,2026-03-16 17:43:00
+14,30,2026-05-06 11:00,Dermatología,Dra. Elena Vidal,Revisión de lunares,No presentado,15,2026-05-06 12:50:00
+15,388,2026-03-30 16:00,Dermatología,Dra. Elena Vidal,Revisión de lunares,Realizada,20,2026-03-30 17:24:00
+16,2,2026-10-14 17:00,Traumatología,Dra. Lucía Prieto,Dolor lumbar,Realizada,15,2026-10-14 18:34:00
+17,299,2026-11-16 11:30,Ginecología,Dra. Sofía Navarro,Control embarazo,Realizada,30,2026-11-16 12:58:00
+18,465,2026-10-27 14:30,Medicina General,Dra. Ana Beltrán,Seguimiento tratamiento,Realizada,20,2026-10-27 16:26:00
+19,194,2026-04-08 10:30,Pediatría,Dra. Carmen Ortega,Fiebre,Realizada,45,2026-04-08 11:22:00
+20,336,2026-04-20 13:00,Medicina General,Dr. Raúl Castillo,Primera visita,Realizada,30,2026-04-20 14:19:00
+21,454,2026-05-06 12:00,Pediatría,,Fiebre,Realizada,45,2026-05-06 13:48:00
+22,485,2026-01-30 12:00,Pediatría,Dra. Carmen Ortega,Vacunación,Realizada,15,2026-01-30 12:35:00
+23,34,2026-07-13 14:00,PEDIATRÍA,Dr. Javier Moreno,Fiebre,Realizada,30,2026-07-13 15:09:00
+24,430,2026-09-10 09:00,Traumatología,Dra. Lucía Prieto,Revisión de fractura,Cancelada,45,2026-08-31 09:00:00
+25,549,2026-07-08 13:30,Cardiología,Dr. Alberto Ruiz,Dolor torácico,Realizada,30,2026-07-08 15:22:00
+26,190,2026-12-09 15:00,Medicina General,Dr. Raúl Castillo,Revisión anual,Programada,20,2026-11-25 15:00:00
+27,15,2026-01-19 16:30,Traumatología,Dr. Pablo Serrano,Dolor de hombro,Realizada,45,2026-01-19 18:30:00
+28,333,2026-08-07 10:30,Traumatología,Dra. Lucía Prieto,Dolor lumbar,Realizada,15,2026-08-07 12:16:00
+29,319,2026-09-28 08:00,Cardiología,,Dolor torácico,No presentado,20,2026-09-28 09:18:00
+30,95,2026-01-15 15:30,Cardiología,Dr. Alberto Ruiz,Palpitaciones,Realizada,20,2026-01-15 16:28:00
+31,88,2026-01-30 12:30,Traumatología,Dra. Lucía Prieto,Lesión de rodilla,Realizada,30,2026-01-30 13:54:00
+32,485,2026-09-11 09:30,Dermatología,Dra. Elena Vidal,,Realizada,20,2026-09-11 11:02:00
+33,336,2026-08-25 12:00,Cardiología,Dra. Marta Gil,Dolor torácico,Realizada,15,2026-08-25 13:42:00
+34,589,2026-05-28 09:30,Pediatría,Dra. Carmen Ortega,Vacunación,Realizada,20,2026-05-28 10:37:00
+35,515,2026-03-11 08:30,Medicina General,Dr. Raúl Castillo,Seguimiento tratamiento,Realizada,15,2026-03-11 09:50:00
+36,87,2026-05-05 09:00,Cardiología,Dra. Marta Gil,Palpitaciones,Realizada,15,2026-05-05 10:28:00
+37,502,2026-10-16 17:00,Pediatría,Dr. Javier Moreno,Fiebre,No presentado,45,2026-10-16 17:47:00
+38,386,2026-01-29 13:00,TRAUMATOLOGÍA,Dr. Pablo Serrano,Dolor lumbar,Cancelada,30,2026-01-21 13:00:00
+39,464,2026-04-22 14:30,Cardiología,Dr. Alberto Ruiz,Revisión cardiológica,Realizada,,2026-04-22 15:21:00
+40,387,2026-07-17 11:30,Medicina General,Dr. Raúl Castillo,Revisión anual,CANCELADA,45,2026-07-11 11:30:00
+41,290,2026-01-19 09:30,Medicina General,Dra. Ana Beltrán,Resultados de análisis,Realizada,45,2026-01-19 10:45:00
+42,575,2026-10-02 16:00,Traumatología,Dra. Lucía Prieto,Lesión de rodilla,Cancelada,20,2026-09-17 16:00:00
+43,3,2026-10-19 13:00,Traumatología,,Dolor de hombro,Cancelada,30,2026-10-07 13:00:00
+44,177,2026-06-10 15:30,Dermatología,Dra. Elena Vidal,Alergia cutánea,Realizada,45,2026-06-10 16:47:00
+45,153,2026-09-21 12:30,Ginecología,Dra. Sofía Navarro,Control embarazo,Realizada,20,2026-09-21 14:02:00
+46,73,2026-03-31 14:00,Pediatría,Dra. Carmen Ortega,Revisión niño sano,Realizada,-30,2026-03-31 14:43:00
+47,213,2026-12-07 14:30,Ginecología,Dra. Sofía Navarro,Planificación familiar,Cancelada,15,2026-12-02 14:30:00
+48,581,2026-05-04 14:00,Pediatría,Dra. Carmen Ortega,Revisión niño sano,Realizada,20,2026-05-04 15:42:00
+49,143,2026-01-12 13:00,Medicina General,Dra. Ana Beltrán,Resultados de análisis,No presentado,30,2026-01-12 14:04:00
+50,515,2026-08-17 16:00,  Traumatología ,Dr. Pablo Serrano,Dolor de hombro,No presentado,30,2026-08-17 17:39:00
+51,106,2026-03-26 12:30,Cardiología,Dra. Marta Gil,Palpitaciones,Realizada,15,2026-03-26 13:19:00
+52,427,2026-08-25 11:30,Dermatología,Dra. Elena Vidal,Acné,Realizada,45,2026-08-25 12:43:00
+53,311,2026-05-04 09:30,CARDIOLOGÍA,Dr. Alberto Ruiz,Palpitaciones,Realizada,30,2026-05-04 11:10:00
+54,38,2026-10-01 17:00,Pediatría,Dra. Carmen Ortega,Revisión niño sano,Cancelada,30,2026-09-25 17:00:00
+55,294,2026-04-20 16:00,Pediatría,Dra. Carmen Ortega,Control de crecimiento,Realizada,30,2026-04-20 16:44:00
+56,438,2026-08-03 17:00,Traumatología,Dra. Lucía Prieto,Revisión de fractura,Realizada,30,2026-08-03 17:52:00
+57,284,2026-03-18 09:30,Dermatología,Dra. Elena Vidal,Erupción cutánea,Realizada,20,2026-03-18 10:16:00
+58,536,2026-06-11 12:30,Medicina General,Dr. Raúl Castillo,Seguimiento tratamiento,Realizada,45,2026-06-11 13:12:00
+59,120,2026-08-03 08:30,Cardiología,Dr. Alberto Ruiz,Control tensión,Realizada,20,2026-08-03 09:04:00
+60,0,2026-04-03 11:00,Medicina General,,Consulta preventiva,Realizada,20,2026-04-03 11:53:00
+61,318,20-01-2026,Pediatría,Dra. Carmen Ortega,Revisión niño sano,Realizada,45,2026-01-20 12:09:00
+62,437,2026-06-19 16:30,Dermatología,Dra. Elena Vidal,Erupción cutánea,Realizada,-30,2026-06-19 18:28:00
+63,476,2026-09-24 15:30,Cardiología,Dr. Alberto Ruiz,,Cancelada,20,2026-09-18 15:30:00
+64,85,2026-04-27 17:00,Medicina General,Dr. Raúl Castillo,Resultados de análisis,Realizada,15,2026-04-27 18:46:00
+65,84,2026-08-27 12:00,Medicina General,Dra. Ana Beltrán,Seguimiento tratamiento,Cancelada,15,2026-08-14 12:00:00
+66,597,2026-12-11 10:30,CARDIOLOGÍA,Dra. Marta Gil,Control tensión,Programada,45,2026-11-27 10:30:00
+67,147,16/02/2026 12:00,Pediatría,Dra. Carmen Ortega,Fiebre,Realizada,30,2026-02-16 13:41:00
+68,210,2026-02-02 13:00,Pediatría,Dr. Javier Moreno,Fiebre,Cancelada,30,2026-01-22 13:00:00
+69,62,2026-05-08 12:00,ginecologia,Dra. Sofía Navarro,Planificación familiar,Realizada,15,2026-05-08 13:38:00
+70,210,2026-06-29 16:00,Medicina General,Dr. Raúl Castillo,Consulta preventiva,Realizada,45,2026-06-29 16:56:00
+71,479,2026-08-27 15:30,Pediatría,Dr. Javier Moreno,Revisión niño sano,Realizada,20,2026-08-27 16:06:00
+72,496,2026-12-11 13:30,Cardiología,Dr. Alberto Ruiz,Control tensión,Programada,45,2026-12-04 13:30:00
+73,362,2026-06-02 13:00,Medicina General,Dra. Ana Beltrán,Consulta preventiva,Realizada,30,2026-06-02 14:21:00
+74,107,2026-05-28 15:30,Cardiología,Dr. Alberto Ruiz,Control tensión,Realizada,20,2026-05-28 16:11:00
+75,268,2026-04-20 08:30,Medicina General,Dra. Ana Beltrán,Seguimiento tratamiento,Realizada,30,2026-04-20 09:35:00
+76,339,2026-11-20 12:00,cardiologia,Dr. Alberto Ruiz,Palpitaciones,No presentado,45,2026-11-20 12:54:00
+77,419,2026-06-01 10:00,Cardiología,Dr. Alberto Ruiz,Dolor torácico,NO PRESENTADO,20,2026-06-01 11:17:00
+78,461,2026-09-29 15:00,Dermatología,Dra. Elena Vidal,Alergia cutánea,Realizada,,2026-09-29 16:53:00
+79,22,2026-09-11 10:00,Cardiología,Dra. Marta Gil,Palpitaciones,Cancelada,30,2026-09-05 10:00:00
+80,361,2026-05-28 15:00,Traumatología,Dra. Lucía Prieto,,Realizada,20,2026-05-28 16:05:00
+81,9999,2026-07-24 17:00,Traumatología,Dr. Pablo Serrano,Revisión de fractura,Realizada,15,2026-07-24 17:56:00
+82,5,2026-11-26 11:30,Cardiología,Dr. Alberto Ruiz,Control tensión,Programada,45,2026-11-20 11:30:00
+83,263,2026-11-19 14:00,Cardiología,Dr. Alberto Ruiz,Palpitaciones,Realizada,20,2026-11-19 15:45:00
+84,16,09-10-2026,Medicina General,Dr. Raúl Castillo,Primera visita,No presentado,45,2026-10-09 15:10:00
+85,209,2026-10-05 08:30,Medicina General,Dr. Raúl Castillo,Revisión anual,Realizada,30,2026-10-05 09:49:00
+86,415,2026-08-24 15:00,Pediatría,Dr. Javier Moreno,Fiebre,Realizada,45,2026-08-24 16:23:00
+87,207,2026-11-17 16:00,Traumatología,Dr. Pablo Serrano,Dolor lumbar,Realizada,45,2026-11-17 16:57:00
+88,114,2026-03-18 11:30,Medicina General,Dr. Raúl Castillo,Consulta preventiva,Realizada,45,2026-03-18 13:27:00
+89,465,2026-12-11 09:00,Cardiología,,Palpitaciones,Programada,30,2026-11-26 09:00:00
+90,206,2026-08-17 12:00,Cardiología,,Dolor torácico,Realizada,20,2026-08-17 13:51:00
+91,450,2026-06-09 10:00,Medicina General,Dr. Raúl Castillo,Seguimiento tratamiento,Realizada,45,2026-06-09 11:57:00
+92,475,2026-03-17 14:30,Cardiología,Dra. Marta Gil,Revisión cardiológica,No presentado,,2026-03-17 16:28:00
+93,386,2026-03-19 08:30,Cardiología,Dra. Marta Gil,Palpitaciones,Realizada,30,2026-03-19 09:17:00
+94,425,2026-10-22 15:00,Traumatología,Dra. Lucía Prieto,Dolor lumbar,Realizada,20,2026-10-22 16:15:00
+95,490,2026-05-22 14:30,Medicina General,,Revisión anual,Cancelada,15,2026-05-14 14:30:00
+96,436,2026-02-09 08:30,Cardiología,Dr. Alberto Ruiz,Dolor torácico,No presentado,30,2026-02-09 09:33:00
+97,485,2026-08-10 11:00,Medicina General,Dra. Ana Beltrán,Consulta preventiva,REALIZADA,45,2026-08-10 11:47:00
+98,599,2026-06-02 09:30,Medicina General,Dr. Raúl Castillo,Seguimiento tratamiento,Realizada,15,2026-06-02 11:04:00
+99,278,20-03-2026,Medicina General,Dr. Raúl Castillo,Resultados de análisis,Realizada,15,2026-03-20 12:45:00
+100,208,2026-02-25 15:00,Pediatría,Dra. Carmen Ortega,Vacunación,Realizada,15,2026-02-25 16:01:00
+101,576,2026-05-01 11:00,Pediatría,Dra. Carmen Ortega,Revisión niño sano,Realizada,15,2026-05-01 12:48:00
+102,379,2026-02-16 11:00,Pediatría,Dra. Carmen Ortega,Fiebre,Realizada,45,2026-02-16 11:40:00
+103,402,2026-03-13 13:00,Traumatología,Dr. Pablo Serrano,Revisión de fractura,Realizada,45,2026-03-13 13:48:00
+104,492,2026-10-26 08:30,dermatologia,Dra. Elena Vidal,Erupción cutánea,Realizada,30,2026-10-26 10:20:00
+105,356,2026-10-30 15:30,Cardiología,Dr. Alberto Ruiz,Dolor torácico,Realizada,45,2026-10-30 16:10:00
+106,523,2026-05-19 16:30,Cardiología,Dra. Marta Gil,Palpitaciones,Realizada,30,2026-05-19 17:07:00
+107,540,2026-05-20 08:30,Dermatología,Dra. Elena Vidal,Erupción cutánea,Cancelada,30,2026-05-09 08:30:00
+108,463,2026-05-26 14:30,Cardiología,Dra. Marta Gil,Revisión cardiológica,No presentado,30,2026-05-26 15:51:00
+109,164,2026-05-25 17:00,Medicina General,Dra. Ana Beltrán,Primera visita,Realizada,20,2026-05-25 18:52:00
+110,33,2026-06-12 15:00,Ginecología,Dra. Sofía Navarro,Control embarazo,CANCELADA,45,2026-06-01 15:00:00
+111,279,2026-03-17 15:30,Medicina General,Dr. Raúl Castillo,Primera visita,Realizada,45,2026-03-17 16:31:00
+112,598,2026-07-29 14:00,Medicina General,Dra. Ana Beltrán,Consulta preventiva,Realizada,30,2026-07-29 15:11:00
+113,389,2026-09-15 08:00,Dermatología,Dra. Elena Vidal,Revisión de lunares,Realizada,15,2026-09-15 09:33:00
+114,538,2026-09-03 09:30,Cardiología,Dr. Alberto Ruiz,Revisión cardiológica,Realizada,45,2026-09-03 10:28:00
+115,503,2026-11-16 16:30,Traumatología,,Dolor de hombro,No presentado,30,2026-11-16 17:36:00
+116,196,2026-05-25 13:30,Medicina General,Dra. Ana Beltrán,Seguimiento tratamiento,realizada ,20,2026-05-25 14:24:00
+117,160,23-09-2026,Dermatología,Dra. Elena Vidal,Acné,Realizada,15,2026-09-23 16:08:00
+118,267,2026-09-11 15:00,  Cardiología ,Dr. Alberto Ruiz,Palpitaciones,Realizada,15,2026-09-11 16:24:00
+119,43,2026-12-10 13:00,Medicina General,Dra. Ana Beltrán,Primera visita,Programada,45,2026-12-05 13:00:00
+120,114,2026-07-22 17:00,Traumatología,Dr. Pablo Serrano,Revisión de fractura,Cancelada,30,2026-07-19 17:00:00
+121,84,2026-11-02 14:30,Cardiología,Dra. Marta Gil,Palpitaciones,Realizada,45,2026-11-02 15:02:00
+122,9999,2026-06-29 13:00,Medicina General,Dra. Ana Beltrán,Consulta preventiva,Realizada,45,2026-06-29 14:20:00
+123,190,2026-05-11 15:00,Ginecología,Dra. Sofía Navarro,Control embarazo,Realizada,30,2026-05-11 15:40:00
+124,380,2026-12-15 09:00,Pediatría,Dr. Javier Moreno,Vacunación,Cancelada,20,2026-12-13 09:00:00
+125,207,2026-01-20 10:00,Pediatría,Dr. Javier Moreno,Control de crecimiento,Realizada,45,2026-01-20 11:29:00
+126,28,2026-07-08 16:30,Medicina General,Dra. Ana Beltrán,Revisión anual,No presentado,20,2026-07-08 17:08:00
+127,150,2026-04-08 12:30,Dermatología,Dra. Elena Vidal,Acné,Realizada,20,2026-04-08 14:15:00
+128,131,2026-11-04 14:30,Dermatología,Dra. Elena Vidal,Revisión de lunares,Realizada,45,2026-11-04 16:23:00
+129,262,2026-06-18 08:00,Pediatría,Dr. Javier Moreno,Control de crecimiento,Realizada,20,2026-06-18 09:10:00
+130,502,2026-03-11 09:00,Traumatología,Dr. Pablo Serrano,Dolor de hombro,Cancelada,45,2026-02-26 09:00:00
+131,142,2026-08-25 14:00,Medicina General,Dr. Raúl Castillo,Revisión anual,Realizada,,2026-08-25 15:32:00
+132,468,2026-11-12 12:30,Cardiología,Dr. Alberto Ruiz,Dolor torácico,No presentado,30,2026-11-12 14:03:00
+133,221,2026-08-28 16:30,Cardiología,Dr. Alberto Ruiz,Revisión cardiológica,Realizada,30,2026-08-28 17:50:00
+134,55,2026-12-10 09:30,Pediatría,Dra. Carmen Ortega,Control de crecimiento,Programada,45,2026-12-01 09:30:00
+135,493,2026-05-11 16:30,Cardiología,Dra. Marta Gil,Control tensión,Realizada,30,2026-05-11 17:06:00
+136,514,2026-07-10 10:00,Cardiología,Dra. Marta Gil,Dolor torácico,Realizada,45,2026-07-10 11:47:00
+137,392,2026-10-07 15:00,  Cardiología ,Dr. Alberto Ruiz,Dolor torácico,Realizada,45,2026-10-07 16:46:00
+138,36,2026-06-08 08:00,Cardiología,Dra. Marta Gil,Palpitaciones,No presentado,45,2026-06-08 09:50:00
+139,184,2026-12-07 10:30,Medicina General,Dr. Raúl Castillo,Consulta preventiva,Programada,15,2026-12-02 10:30:00
+140,485,2026-07-30 16:30,Dermatología,Dra. Elena Vidal,Acné,Realizada,20,2026-07-30 17:43:00
+141,297,2026-11-23 17:00,cardiologia,Dra. Marta Gil,Palpitaciones,Realizada,15,2026-11-23 17:57:00
+142,566,2026-08-31 11:00,Medicina General,Dra. Ana Beltrán,Seguimiento tratamiento,Realizada,45,2026-08-31 11:35:00
+143,358,2026-11-18 12:30,GINECOLOGÍA,Dra. Sofía Navarro,Control embarazo,Cancelada,20,2026-11-07 12:30:00
+144,545,2026-11-09 08:00,Cardiología,Dr. Alberto Ruiz,Revisión cardiológica,Realizada,45,2026-11-09 08:56:00
+145,580,2026-12-02 17:00,TRAUMATOLOGÍA,Dr. Pablo Serrano,Lesión de rodilla,Programada,30,2026-11-29 17:00:00
+146,341,2026-08-31 13:00,Traumatología,Dra. Lucía Prieto,Revisión de fractura,Realizada,30,2026-08-31 14:29:00
+147,55,2026-12-08 11:30,Dermatología,Dra. Elena Vidal,,Programada,20,2026-12-07 11:30:00
+148,372,2026-08-28 10:30,Medicina General,Dr. Raúl Castillo,Revisión anual,Realizada,45,2026-08-28 12:06:00
+149,120,2026-02-09 10:30,Medicina General,Dra. Ana Beltrán,Seguimiento tratamiento,Realizada,45,2026-02-09 11:08:00
+150,455,2026-04-13 09:00,Traumatología,Dra. Lucía Prieto,Dolor lumbar,Realizada,30,2026-04-13 10:53:00
+151,104,2026-07-14 11:30,Cardiología,Dr. Alberto Ruiz,Control tensión,Cancelada,45,2026-07-03 11:30:00
+152,298,21/01/2026 11:30,Ginecología,Dra. Sofía Navarro,Planificación familiar,Realizada,45,2026-01-21 13:26:00
+153,336,2026-08-03 12:30,Medicina General,Dr. Raúl Castillo,Seguimiento tratamiento,Realizada,20,2026-08-03 13:10:00
+154,482,2026-02-02 08:30,Dermatología,Dra. Elena Vidal,Acné,No presentado,15,2026-02-02 09:14:00
+155,143,2026-05-01 15:30,  Medicina General ,Dr. Raúl Castillo,Primera visita,Realizada,15,2026-05-01 17:06:00
+156,230,2026-06-23 15:00,Pediatría,Dra. Carmen Ortega,Fiebre,Realizada,30,2026-06-23 16:21:00
+157,540,2026-10-26 10:00,Traumatología,Dr. Pablo Serrano,Revisión de fractura,Realizada,30,2026-10-26 11:57:00
+158,224,2026-01-21 16:00,Medicina General,Dra. Ana Beltrán,Resultados de análisis,Realizada,45,2026-01-21 16:40:00
+159,499,2026-06-30 15:30,Pediatría,Dra. Carmen Ortega,Fiebre,Cancelada,15,2026-06-29 15:30:00
+160,298,2026-05-05 09:00,Medicina General,Dr. Raúl Castillo,Consulta preventiva,No presentado,15,2026-05-05 10:08:00
+161,228,2026-02-16 15:30,Ginecología,Dra. Sofía Navarro,Control embarazo,Realizada,15,2026-02-16 16:21:00
+162,528,2026-08-26 12:00,Cardiología,Dr. Alberto Ruiz,Control tensión,Realizada,20,2026-08-26 13:14:00
+163,255,29/06/2026 17:00,Cardiología,Dr. Alberto Ruiz,Revisión cardiológica,Cancelada,20,2026-06-21 17:00:00
+164,127,2026-01-07 11:00,Traumatología,Dr. Pablo Serrano,Dolor lumbar,Cancelada,30,2026-01-06 11:00:00
+165,190,2026-09-11 13:00,Cardiología,Dra. Marta Gil,Dolor torácico,Realizada,30,2026-09-11 14:58:00
+166,360,2026-05-05 13:30,Pediatría,Dra. Carmen Ortega,Revisión niño sano,Realizada,30,2026-05-05 14:51:00
+167,204,2026-03-30 09:30,Dermatología,Dra. Elena Vidal,Revisión de lunares,Realizada,15,2026-03-30 10:24:00
+168,452,2026-05-26 17:00,cardiologia,Dra. Marta Gil,Palpitaciones,Realizada,45,2026-05-26 18:21:00
+169,253,2026-06-01 08:30,Dermatología,Dra. Elena Vidal,Alergia cutánea,No presentado,45,2026-06-01 09:53:00
+170,168,2026-10-05 14:30,Traumatología,Dr. Pablo Serrano,Revisión de fractura,Realizada,15,2026-10-05 15:23:00
+171,570,2026-01-14 10:00,Dermatología,Dra. Elena Vidal,Alergia cutánea,Realizada,20,2026-01-14 11:37:00
+172,599,2026-04-30 17:00,Ginecología,Dra. Sofía Navarro,Control embarazo,Realizada,20,2026-04-30 18:41:00
+173,265,2026-09-18 11:00,Dermatología,Dra. Elena Vidal,Erupción cutánea,No presentado,30,2026-09-18 11:32:00
+174,244,2026-05-11 15:30,Dermatología,Dra. Elena Vidal,Erupción cutánea,No presentado,,2026-05-11 16:56:00
+175,77,2026-08-19 08:30,Pediatría,Dra. Carmen Ortega,Vacunación,NO PRESENTADO,45,2026-08-19 09:51:00
+176,3,2026-03-16 10:30,Traumatología,Dra. Lucía Prieto,Revisión de fractura,Realizada,30,2026-03-16 12:06:00
+177,83,2026-11-26 09:00,Pediatría,,Vacunación,Programada,15,2026-11-14 09:00:00
+178,556,2026-08-24 13:00,Dermatología,Dra. Elena Vidal,Alergia cutánea,Realizada,15,2026-08-24 14:38:00
+179,233,2026-01-30 15:30,Cardiología,Dr. Alberto Ruiz,Control tensión,Cancelada,45,2026-01-17 15:30:00
+180,184,2026-06-01 10:00,Medicina General,Dr. Raúl Castillo,Consulta preventiva,Realizada,30,2026-06-01 12:00:00
+181,508,2026-07-06 11:00,Medicina General,Dra. Ana Beltrán,Consulta preventiva,Cancelada,20,2026-07-03 11:00:00
+182,598,2026-08-03 16:30,Pediatría,Dr. Javier Moreno,Control de crecimiento,Cancelada,20,2026-07-30 16:30:00
+183,441,2026-12-07 17:00,Ginecología,Dra. Sofía Navarro,Consulta preventiva,Programada,20,2026-12-03 17:00:00
+184,113,2026-12-02 09:00,Pediatría,Dr. Javier Moreno,Vacunación,cancelada ,30,2026-11-29 09:00:00
+185,283,2026-10-30 11:00,Pediatría,Dr. Javier Moreno,Control de crecimiento,Realizada,30,2026-10-30 12:10:00
+186,467,2026-07-31 12:30,Pediatría,Dra. Carmen Ortega,Revisión niño sano,Cancelada,20,2026-07-25 12:30:00
+187,372,2026-10-26 09:30,Medicina General,Dra. Ana Beltrán,Consulta preventiva,Realizada,20,2026-10-26 11:10:00
+188,524,2026-02-02 09:00,Traumatología,Dr. Pablo Serrano,Revisión de fractura,Cancelada,15,2026-01-27 09:00:00
+189,574,2026-12-14 15:00,Medicina General,Dr. Raúl Castillo,Seguimiento tratamiento,Programada,30,2026-12-09 15:00:00
+190,474,2026-05-18 09:30,Medicina General,Dra. Ana Beltrán,Seguimiento tratamiento,Realizada,15,2026-05-18 10:16:00
+191,204,2026-09-21 11:30,Medicina General,Dra. Ana Beltrán,Consulta preventiva,Realizada,30,2026-09-21 12:10:00
+192,465,29/06/2026 08:30,Pediatría,Dra. Carmen Ortega,Vacunación,Realizada,20,2026-06-29 09:29:00
+193,141,2026-08-19 12:30,Dermatología,Dra. Elena Vidal,Acné,No presentado,45,2026-08-19 13:37:00
+194,182,2026-07-29 13:00,Dermatología,Dra. Elena Vidal,Erupción cutánea,Cancelada,15,2026-07-19 13:00:00
+195,284,2026-09-07 13:00,Cardiología,Dra. Marta Gil,Dolor torácico,Cancelada,20,2026-09-02 13:00:00
+196,292,09/01/2026 16:30,Pediatría,Dr. Javier Moreno,Fiebre,Realizada,20,2026-01-09 17:37:00
+197,132,2026-10-30 10:00,Pediatría,Dra. Carmen Ortega,Fiebre,Cancelada,45,2026-10-26 10:00:00
+198,109,2026-07-16 08:00,Pediatría,Dr. Javier Moreno,Vacunación,Realizada,45,2026-07-16 09:25:00
+199,55,2026-01-19 15:30,Traumatología,Dr. Pablo Serrano,Dolor lumbar,Realizada,15,2026-01-19 16:00:00
+200,353,2026-01-07 10:00,Medicina General,Dr. Raúl Castillo,Revisión anual,Realizada,-30,2026-01-07 10:50:00
+201,269,2026-05-07 13:00,Pediatría,Dr. Javier Moreno,Control de crecimiento,Realizada,30,2026-05-07 14:22:00
+202,459,2026-12-04 09:00,Medicina General,Dra. Ana Beltrán,Primera visita,Programada,45,2026-11-22 09:00:00
+203,120,2026-01-27 12:30,Medicina General,Dr. Raúl Castillo,,Realizada,30,2026-01-27 13:05:00
+204,126,2026-04-17 08:30,Pediatría,Dra. Carmen Ortega,,Realizada,20,2026-04-17 10:30:00
+205,440,2026-04-27 15:30,Medicina General,Dr. Raúl Castillo,Resultados de análisis,Realizada,20,2026-04-27 16:31:00
+206,213,2026-09-24 16:30,Dermatología,Dra. Elena Vidal,Alergia cutánea,Realizada,30,2026-09-24 18:14:00
+207,313,2026-07-21 15:30,Dermatología,Dra. Elena Vidal,Revisión de lunares,CANCELADA,30,2026-07-11 15:30:00
+208,237,2026-02-09 08:30,Pediatría,Dra. Carmen Ortega,Vacunación,Realizada,30,2026-02-09 09:11:00
+209,297,2026-09-07 12:30,MEDICINA GENERAL,Dr. Raúl Castillo,Consulta preventiva,Realizada,30,2026-09-07 13:34:00
+210,391,2026-10-05 08:30,Medicina General,Dra. Ana Beltrán,Resultados de análisis,Realizada,30,2026-10-05 09:03:00
+211,471,2026-05-08 10:00,Medicina General,Dr. Raúl Castillo,Revisión anual,Realizada,15,2026-05-08 10:49:00
+212,586,2026-06-09 16:30,TRAUMATOLOGÍA,Dra. Lucía Prieto,Lesión de rodilla,Realizada,20,2026-06-09 17:17:00
+213,584,2026-10-23 11:30,Traumatología,Dr. Pablo Serrano,Revisión de fractura,Cancelada,20,2026-10-15 11:30:00
+214,338,2026-10-30 13:00,Dermatología,Dra. Elena Vidal,Erupción cutánea,No presentado,20,2026-10-30 14:21:00
+215,182,2026-06-29 13:00,Medicina General,Dr. Raúl Castillo,Seguimiento tratamiento,Cancelada,30,2026-06-28 13:00:00
+216,277,2026-03-17 13:00,Cardiología,Dr. Alberto Ruiz,Control tensión,no presentado ,45,2026-03-17 14:30:00
+217,594,2026-11-02 11:00,DERMATOLOGÍA,Dra. Elena Vidal,Acné,Realizada,45,2026-11-02 12:39:00
+218,235,26/02/2026 12:30,Pediatría,Dr. Javier Moreno,Control de crecimiento,Realizada,15,2026-02-26 14:02:00
+219,546,2026-04-13 11:00,Traumatología,Dr. Pablo Serrano,Dolor de hombro,No presentado,30,2026-04-13 12:34:00
+220,576,2026-10-07 15:00,Pediatría,Dra. Carmen Ortega,Vacunación,No presentado,15,2026-10-07 15:59:00
+221,446,2026-03-02 08:30,Cardiología,Dr. Alberto Ruiz,Revisión cardiológica,Realizada,45,2026-03-02 09:41:00
+222,277,2026-05-29 15:30,Traumatología,Dra. Lucía Prieto,Dolor lumbar,Realizada,20,2026-05-29 16:54:00
+223,391,2026-07-29 11:00,Traumatología,Dra. Lucía Prieto,Revisión de fractura,Realizada,30,2026-07-29 12:44:00
+224,254,2026-04-16 09:30,Pediatría,Dra. Carmen Ortega,Control de crecimiento,Cancelada,20,2026-04-07 09:30:00
+225,360,2026-10-21 16:00,Cardiología,Dra. Marta Gil,Dolor torácico,No presentado,20,2026-10-21 17:44:00
+226,424,2026-07-06 09:00,Cardiología,Dr. Alberto Ruiz,Palpitaciones,Realizada,45,2026-07-06 10:57:00
+227,249,2026-05-20 12:30,Dermatología,,Erupción cutánea,Cancelada,20,2026-05-17 12:30:00
+228,434,2026-11-09 12:00,Pediatría,Dra. Carmen Ortega,Control de crecimiento,Realizada,20,2026-11-09 12:51:00
+229,423,2026-02-09 11:30,Pediatría,Dra. Carmen Ortega,Control de crecimiento,Realizada,15,2026-02-09 12:28:00
+230,290,2026-02-26 10:00,Ginecología,Dra. Sofía Navarro,Consulta preventiva,Realizada,20,2026-02-26 10:36:00
+231,509,2026-08-10 14:30,Medicina General,Dra. Ana Beltrán,Primera visita,Realizada,15,2026-08-10 16:07:00
+232,286,2026-04-13 13:00,Traumatología,Dr. Pablo Serrano,Lesión de rodilla,No presentado,30,2026-04-13 14:43:00
+233,97,2026-08-03 14:00,Traumatología,Dra. Lucía Prieto,Dolor de hombro,No presentado,30,2026-08-03 15:32:00
+234,351,2026-09-01 08:30,Traumatología,Dr. Pablo Serrano,Lesión de rodilla,Realizada,20,2026-09-01 10:20:00
+235,27,2026-01-14 09:00,Traumatología,Dr. Pablo Serrano,Revisión de fractura,No presentado,15,2026-01-14 10:15:00
+236,565,2026-03-16 14:00,Medicina General,Dr. Raúl Castillo,Consulta preventiva,Realizada,45,2026-03-16 15:35:00
+237,33,2026-11-05 12:30,Medicina General,Dr. Raúl Castillo,Seguimiento tratamiento,Realizada,20,2026-11-05 13:04:00
+238,322,2026-04-28 11:30,cardiologia,Dr. Alberto Ruiz,Dolor torácico,No presentado,15,2026-04-28 12:18:00
+239,246,2026-09-07 08:30,Ginecología,Dra. Sofía Navarro,Planificación familiar,Cancelada,-30,2026-08-23 08:30:00
+240,289,2026-09-28 15:00,Medicina General,Dr. Raúl Castillo,Revisión anual,Cancelada,15,2026-09-18 15:00:00
+241,331,2026-07-07 11:30,  Ginecología ,Dra. Sofía Navarro,Control embarazo,Realizada,20,2026-07-07 12:44:00
+242,170,2026-07-16 13:30,Traumatología,Dra. Lucía Prieto,Revisión de fractura,No presentado,15,2026-07-16 14:49:00
+243,422,2026-07-27 10:30,Medicina General,Dr. Raúl Castillo,,No presentado,45,2026-07-27 11:36:00
+244,274,2026-07-06 10:00,Cardiología,Dra. Marta Gil,Palpitaciones,Cancelada,20,2026-06-28 10:00:00
+245,126,2026-04-15 12:00,Pediatría,Dr. Javier Moreno,Control de crecimiento,Realizada,30,2026-04-15 13:50:00
+246,150,2026-10-08 12:00,Cardiología,Dra. Marta Gil,Dolor torácico,Realizada,45,2026-10-08 13:04:00
+247,315,2026-03-16 10:00,Medicina General,Dr. Raúl Castillo,Seguimiento tratamiento,Realizada,30,2026-03-16 10:51:00
+248,205,2026-10-13 13:30,Traumatología,Dr. Pablo Serrano,Revisión de fractura,REALIZADA,30,2026-10-13 14:34:00
+249,534,2026-01-16 08:00,Traumatología,Dra. Lucía Prieto,Dolor lumbar,Realizada,30,2026-01-16 09:12:00
+250,355,2026-03-04 12:30,Cardiología,Dr. Alberto Ruiz,Dolor torácico,Realizada,15,2026-03-04 13:00:00
+251,346,2026-03-30 16:00,Medicina General,Dr. Raúl Castillo,Resultados de análisis,Realizada,45,2026-03-30 16:56:00
+252,59,2026-03-02 14:00,Medicina General,Dra. Ana Beltrán,Seguimiento tratamiento,Realizada,15,2026-03-02 15:58:00
+253,297,2026-05-13 15:30,Traumatología,Dra. Lucía Prieto,Lesión de rodilla,Realizada,45,2026-05-13 16:03:00
+254,284,2026-01-12 10:30,Dermatología,Dra. Elena Vidal,Revisión de lunares,Realizada,20,2026-01-12 11:52:00
+255,126,2026-04-03 10:00,Medicina General,Dra. Ana Beltrán,Consulta preventiva,Cancelada,30,2026-03-30 10:00:00
+256,581,2026-03-09 08:30,CARDIOLOGÍA,Dr. Alberto Ruiz,Control tensión,No presentado,45,2026-03-09 09:55:00
+257,252,2026-09-07 16:00,Cardiología,Dr. Alberto Ruiz,Control tensión,Realizada,45,2026-09-07 17:14:00
+258,329,2026-11-06 16:00,Pediatría,Dra. Carmen Ortega,Control de crecimiento,Realizada,20,2026-11-06 17:07:00
+259,395,2026-10-15 12:30,Medicina General,Dr. Raúl Castillo,Revisión anual,Cancelada,30,2026-10-11 12:30:00
+260,435,2026-02-16 08:30,Traumatología,Dra. Lucía Prieto,Dolor lumbar,No presentado,30,2026-02-16 09:15:00
+261,316,2026-07-13 08:00,Traumatología,Dra. Lucía Prieto,Dolor de hombro,Realizada,30,2026-07-13 09:24:00
+262,410,2026-03-30 13:00,Traumatología,Dra. Lucía Prieto,Lesión de rodilla,Cancelada,30,2026-03-22 13:00:00
+263,327,2026-05-27 09:00,Cardiología,Dr. Alberto Ruiz,Palpitaciones,No presentado,30,2026-05-27 10:59:00
+264,18,2026-04-01 17:00,Ginecología,Dra. Sofía Navarro,Planificación familiar,No presentado,20,2026-04-01 17:40:00
+265,34,2026-01-09 08:30,Cardiología,Dr. Alberto Ruiz,Revisión cardiológica,No presentado,15,2026-01-09 09:00:00
+266,274,2026-03-03 12:00,MEDICINA GENERAL,Dr. Raúl Castillo,Resultados de análisis,Realizada,20,2026-03-03 13:19:00
+267,244,01/06/2026 10:30,Medicina General,Dra. Ana Beltrán,Consulta preventiva,Cancelada,30,2026-05-27 10:30:00
+268,515,2026-05-13 16:30,Ginecología,Dra. Sofía Navarro,Consulta preventiva,Realizada,20,2026-05-13 18:02:00
+269,302,2026-03-16 15:00,Pediatría,Dra. Carmen Ortega,Control de crecimiento,Realizada,30,2026-03-16 16:50:00
+270,86,2026-07-01 10:00,ginecologia,Dra. Sofía Navarro,Planificación familiar,Realizada,15,2026-07-01 11:12:00
+271,472,2026-06-08 10:00,Traumatología,Dra. Lucía Prieto,Lesión de rodilla,No presentado,15,2026-06-08 11:07:00
+272,203,2026-06-08 11:30,  Medicina General ,Dr. Raúl Castillo,Seguimiento tratamiento,Realizada,45,2026-06-08 13:22:00
+273,407,2026-10-27 11:00,Pediatría,Dra. Carmen Ortega,Fiebre,Realizada,15,2026-10-27 12:59:00
+274,59,2026-05-18 08:30,Cardiología,Dr. Alberto Ruiz,Control tensión,Realizada,45,2026-05-18 10:14:00
+275,0,2026-11-17 12:30,Medicina General,Dr. Raúl Castillo,Resultados de análisis,Cancelada,45,2026-11-05 12:30:00
+276,438,23-03-2026,Cardiología,Dra. Marta Gil,Palpitaciones,Cancelada,30,2026-03-10 17:00:00
+277,9999,2026-04-01 11:30,Cardiología,Dr. Alberto Ruiz,Control tensión,Cancelada,20,2026-03-29 11:30:00
+278,1,2026-11-10 11:00,TRAUMATOLOGÍA,Dra. Lucía Prieto,Dolor lumbar,Realizada,15,2026-11-10 11:46:00
+279,558,2026-08-11 10:00,Cardiología,Dra. Marta Gil,Palpitaciones,Realizada,20,2026-08-11 11:47:00
+280,502,2026-02-19 17:00,Traumatología,Dr. Pablo Serrano,Dolor de hombro,Cancelada,15,2026-02-10 17:00:00
+281,398,2026-07-20 15:00,Traumatología,Dra. Lucía Prieto,Dolor de hombro,Realizada,30,2026-07-20 15:42:00
+282,106,2026-09-15 11:30,traumatologia,Dra. Lucía Prieto,Dolor lumbar,Realizada,20,2026-09-15 12:59:00
+283,253,2026-01-07 16:30,Cardiología,Dr. Alberto Ruiz,Revisión cardiológica,Realizada,20,2026-01-07 17:13:00
+284,232,2026-02-09 16:30,Traumatología,Dra. Lucía Prieto,Dolor lumbar,Realizada,30,2026-02-09 17:56:00
+285,326,2026-11-02 09:30,  Cardiología ,Dr. Alberto Ruiz,Palpitaciones,No presentado,20,2026-11-02 11:02:00
+286,576,2026-03-06 16:30,  Cardiología ,Dra. Marta Gil,Dolor torácico,Realizada,20,2026-03-06 17:52:00
+287,493,2026-09-18 12:30,Medicina General,Dr. Raúl Castillo,Revisión anual,Realizada,30,2026-09-18 14:29:00
+288,280,2026-04-14 13:30,Pediatría,Dr. Javier Moreno,Vacunación,Cancelada,30,2026-04-05 13:30:00
+289,67,2026-12-14 13:00,Medicina General,Dr. Raúl Castillo,Revisión anual,Programada,30,2026-12-01 13:00:00
+290,198,2026-03-04 10:00,Pediatría,Dr. Javier Moreno,Control de crecimiento,Realizada,15,2026-03-04 11:17:00
+291,415,2026-11-30 11:00,Medicina General,Dr. Raúl Castillo,Revisión anual,Programada,45,2026-11-25 11:00:00
+292,172,14/09/2026 12:00,Pediatría,Dr. Javier Moreno,Revisión niño sano,Realizada,15,2026-09-14 12:37:00
+293,260,2026-04-06 13:30,Medicina General,Dr. Raúl Castillo,Revisión anual,Realizada,30,2026-04-06 14:40:00
+294,366,2026-06-10 13:00,Traumatología,Dra. Lucía Prieto,Dolor de hombro,Realizada,30,2026-06-10 14:39:00
+295,229,2026-03-24 13:00,Traumatología,Dra. Lucía Prieto,Revisión de fractura,Realizada,30,2026-03-24 13:54:00
+296,22,2026-08-12 11:30,Traumatología,Dra. Lucía Prieto,Dolor lumbar,Realizada,45,2026-08-12 13:26:00
+297,0,2026-11-12 11:00,Cardiología,Dr. Alberto Ruiz,Revisión cardiológica,Realizada,15,2026-11-12 11:39:00
+298,179,2026-10-14 12:30,Traumatología,Dra. Lucía Prieto,Revisión de fractura,No presentado,45,2026-10-14 13:45:00
+299,302,2026-05-06 17:00,Pediatría,Dr. Javier Moreno,Revisión niño sano,Realizada,15,2026-05-06 17:35:00
+300,544,2026-07-13 14:00,Medicina General,Dra. Ana Beltrán,Seguimiento tratamiento,Realizada,45,2026-07-13 15:50:00
+291,415,2026-11-30 11:00,Medicina General,Dr. Raúl Castillo,Revisión anual,Cancelada,45,2026-11-27 11:00:00
+142,566,2026-08-31 11:00,Medicina General,Dra. Ana Beltrán,Seguimiento tratamiento,No presentado,45,2026-09-02 11:35:00
+206,213,2026-09-24 16:30,Dermatología,Dra. Elena Vidal,Alergia cutánea,No presentado,30,2026-09-26 18:14:00
+211,471,2026-05-08 10:00,Medicina General,Dr. Raúl Castillo,Revisión anual,No presentado,15,2026-05-10 10:49:00
+51,106,2026-03-26 12:30,Cardiología,Dra. Marta Gil,Palpitaciones,No presentado,15,2026-03-28 13:19:00
+284,232,2026-02-09 16:30,Traumatología,Dra. Lucía Prieto,Dolor lumbar,No presentado,30,2026-02-11 17:56:00
