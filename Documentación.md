@@ -151,7 +151,7 @@ Algunos campos que considero interesante explicar de donde provienen, qué conti
 
 - `fecha_pago` y "método_pago" admite nulos mientras el pago esté pendiente.
 
-Una vez generada la estructura de los datos vamos a generar un conjunto de estos con los que poder trabajar en las fases posteriores:
+Una vez generada la estructura de los datos vamos a generar un conjunto de estos con los que poder trabajar en las fases posteriores. Para ello se ha seguido los mismos mecanismos que en con las fuentes anteriores.
 
 ## Preparar el entorno en Databricks
 
