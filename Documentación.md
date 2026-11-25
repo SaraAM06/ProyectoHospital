@@ -55,7 +55,64 @@ Mencionar que se han introducido de manera intencional pequeños fallos, entre l
 
 ### Fuente 2: Citas Médicas
 
+Las citas médicas están en formato CSV. Aunque los datos de prueba se generaron de manera pseudoaleatoria mediante un script de Python, siguen una serie de criterios generales. Son los siguientes:
+
+-	Que las cuatro fuentes se puedan unir. El campo `id_paciente` y `id_cita` dependen de la base de datos de pacientes y facturación respectivamente. Esto es importante para que exista una correspondencia entre los datos y las distintas fuentes.
+  
+-	Que tengan errores realistas e intencionados. Al igual que en el resto de fuentes esto es algo crucial para que el proceso de limpieza sea lo más apurado posible a lo que podría ser en un proyecto real donde no todos los datos llegan curados completamente. Entre los errores más comunes que se pueden encontrar en este documento están: disforia de mayúsculas/minúsculas, espacios sobrantes campos nulos, entre otros.
+
+Respecto a que campos contiene y sus características especiales, se encuentran resumidas visualmente en la siguiente tabla:
+
+| Campo | Por qué existe |
+|---|---|
+| `id_analisis` | Identificador único (formato `AN-0001`, como lo daría un sistema externo, distinto del entero de las otras fuentes). |
+| `id_paciente` | Une con Pacientes. |
+| `id_cita` | Puede ser `null`, porque no todo análisis sale de una cita. |
+| `fecha_toma` | Fecha y hora de la extracción, en formato ISO. |
+| `tipo_analisis` | Hemograma, Bioquímica o Perfil tiroideo. |
+| `laboratorio` | Procedencia del resultado. |
+| `resultados[]` | Lista anidada con `parametro`, `valor`, `unidad` y `rango_referencia`. |
+| `updated_at` | Para la carga incremental. |
+
+El archivo CSV se llama `citas_medicas.csv` y puede encontrarse en este mismo repositorio dentro de la carpeta `Fuente2_CitasMedicas`.
+
 ### Fuente 3: Análisis Clínicos
+
+Los análisis clínicos están en formato JSON anidado. Simularía la información enviada desde un laboratorio externo al hospital sobre sus pacientes. Este es un ejemplo de uno de los registros que aparecen en el JSON:
+
+```
+{
+  "id_analisis": "AN-0001",
+  "id_paciente": 22,
+  "id_cita": null,
+  "fecha_toma": "2026-10-13T12:00:00",
+  "tipo_analisis": "Perfil tiroideo",
+  "laboratorio": "LabSalud Norte",
+  "resultados": [
+    { "parametro": "TSH", "valor": 3.5, "unidad": "mUI/L", "rango_referencia": "0.4-4.0" },
+    { "parametro": "T4 libre", "valor": 1.6, "unidad": "ng/dL", "rango_referencia": "0.8-1.8" }
+  ],
+  "updated_at": "2026-10-14T12:00:00"
+}
+```
+Al igual que con la fuente anterior, os muestro una tabla con los distintos campos y que contienen:
+
+| Campo | Tipo | Qué contiene | Ejemplo |
+|---|---|---|---|
+| `id_analisis` | Texto | Identificador único del análisis, con formato de sistema externo. | `AN-0001` |
+| `id_paciente` | Entero | Paciente al que pertenece el análisis. Une con `Pacientes.id_paciente`. | `22` |
+| `id_cita` | Entero o `null` | Cita de la que procede el análisis. Es `null` cuando el análisis no sale de una cita. | `19` / `null` |
+| `fecha_toma` | Texto (fecha y hora ISO 8601) | Momento en que se extrajo la muestra. | `2026-10-13T12:00:00` |
+| `tipo_analisis` | Texto | Categoría del análisis: Hemograma, Bioquímica o Perfil tiroideo. | `Perfil tiroideo` |
+| `laboratorio` | Texto | Laboratorio que realizó el análisis y envió el resultado. | `LabSalud Norte` |
+| `resultados` | Lista de objetos | Mediciones del análisis. Cada elemento es un parámetro medido. | (ver filas siguientes) |
+| `resultados[].parametro` | Texto | Nombre de la magnitud medida. | `TSH` |
+| `resultados[].valor` | Número decimal | Valor obtenido en la medición. | `3.5` |
+| `resultados[].unidad` | Texto | Unidad en la que se expresa el valor. | `mUI/L` |
+| `resultados[].rango_referencia` | Texto | Intervalo considerado normal para ese parámetro. | `0.4-4.0` |
+| `updated_at` | Texto (fecha y hora ISO 8601) | Última modificación del registro. Se usa en la carga incremental. | `2026-10-14T12:00:00` |
+
+El archivo JSON se llama `analisis_clinicos.json` y puede encontrarse en este mismo repositorio dentro de la carpeta `Fuente3_AnalisisClinicos`.
 
 ### Fuente 4: Facturación
 
