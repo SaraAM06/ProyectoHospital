@@ -22,7 +22,7 @@ El objetivo de este proyecto es unificar los datos de las distintas fuentes, lim
 
 ## Preparación de las Fuentes de Datos
 
-### Fase 1: Pacientes
+### Fuente 1: Pacientes
 
 El primer paso ha sido crear la base de datos. Está en formato T-SQL. Toda esta parte se ha realizado desde el editor de SQL Server Management Studio 22. El nombre de la base de datos es: "HospitalVillaSalud". La información de facturación reside también en esta misma localización, en tablas separadas.
 
@@ -53,11 +53,11 @@ La ingesta de datos de prueba se han hecho mediante el script "ingesta_datos.sql
 
 Mencionar que se han introducido de manera intencional pequeños fallos, entre los que se encuentran: campos nulos, espacios extras, nacionalidades escritas de maneras distintas o discordancia de mayúsculas. Fallos sobre los que trabajaremos más adelante para su solución.
 
-### Fase 2: Citas Médicas
+### Fuente 2: Citas Médicas
 
-### Fase 3: Análisis Clínicos
+### Fuente 3: Análisis Clínicos
 
-### Fase 4: Facturación
+### Fuente 4: Facturación
 
 La tabla de facturación es sobre la misma base de datos en local que en la fase 1: "HospitalVillaSalud".
 
