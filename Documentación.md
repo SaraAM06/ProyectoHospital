@@ -59,9 +59,9 @@ Las citas médicas están en formato CSV. Aunque los datos de prueba se generaro
 
 -	Que las cuatro fuentes se puedan unir. El campo `id_paciente` y `id_cita` dependen de la base de datos de pacientes y facturación respectivamente. Esto es importante para que exista una correspondencia entre los datos y las distintas fuentes.
   
--	Que tengan errores realistas e intencionados. Al igual que en el resto de fuentes esto es algo crucial para que el proceso de limpieza sea lo más apurado posible a lo que podría ser en un proyecto real donde no todos los datos llegan curados completamente. Entre los errores más comunes que se pueden encontrar en este documento están: disforia de mayúsculas/minúsculas, espacios sobrantes campos nulos, entre otros.
+-	Que tengan errores realistas e intencionados. Al igual que en el resto de fuentes esto es algo crucial para que el proceso de limpieza sea lo más apurado posible a lo que podría ser en un proyecto real donde no todos los datos llegan curados completamente.
 
-Respecto a que campos contiene y sus características especiales, se encuentran resumidas visualmente en la siguiente tabla:
+Respecto a qué campos contiene y sus características especiales, se encuentran resumidas visualmente en la siguiente tabla:
 
 | Campo | Por qué existe |
 |---|---|
