@@ -237,4 +237,24 @@ El registro es válido para guardarse, pero tiene algún defecto que conviene fi
 
 ### 3. Resultado de las Comprobaciones
 
+#### Comprobaciones Pacientes
 
+![pacientes](Imagenes/comprobacion_pacientes.png)
+
+#### Comprobaciones Citas
+
+![citas](Imagenes/comprobacion_citas_1.png)
+
+![citas](Imagenes/comprobacion_citas_2.png)
+
+#### Comprobaciones Análisis Médicos
+
+![analisis](Imagenes/comprobacion_analisis_1.png)
+
+![analisis](Imagenes/comprobacion_analisis_2.png)
+
+#### Comprobaciones Facturas
+
+![facturas](Imagenes/comprobacion_facturas_1.png)
+
+![facturas](Imagenes/comprobacion_facturas_2.png)
