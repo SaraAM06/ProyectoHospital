@@ -190,4 +190,51 @@ Dentro de este repositorio, en la carpeta `Notebooks` -> `Bronze` puedes acceder
 
 ## Capa Silver
 
+Durante esta capa hacemos la limpieza de datos, los cargamos desde la capa bronze y los transformamos.
+
+### 1. Estructura común de los Notebooks
+
+Los 4 notebooks (`01_silver_pacientes`, `02_silver_citas`, `03_silver_analisis` y `04_silver_facturas`) siguen exactamente el mismo flujo en **6 pasos**:
+
+1. **Configuración e inspección:** Se definen las rutas de origen (`bronze`), destino (`silver`) y cuarentena (`silver.*_cuarentena`). Se revisa cuántos registros entran y si hay duplicados.
+2. **Creación de tablas (DDL):** Se crean las tablas en Silver con tipos de datos estrictos (`INT`, `DATE`, `TIMESTAMP`, `DECIMAL`), columnas de auditoría (`_silver_processed_at`) y flags de calidad (`dq_*`). En *Análisis* se crean dos tablas: cabecera y detalle de resultados.
+3. **Limpieza y reglas de calidad:** Se convierten los textos a sus tipos reales de forma segura (`try_cast`), se limpian espacios y mayúsculas, y se evalúan las reglas de negocio.
+4. **Carga incremental y deduplicación (`upsert`):**
+   * Los registros con fallos graves se envían a una tabla de **cuarentena**.
+   * Si un registro viene repetido, se ordena por fecha de actualización (`updated_at`) y se conserva **solo la versión más reciente**.
+   * Se aplica un `MERGE INTO` para insertar registros nuevos o actualizar los existentes.
+5. **Cruces entre tablas:** Se verifica que los identificadores existan en otras tablas ya limpias (por ejemplo, que el paciente de una cita exista en `silver.pacientes`).
+6. **Comprobaciones finales:** Se ejecutan consultas SQL para confirmar que los conteos cuadran, los duplicados desaparecieron y las anomalías quedaron marcadas.
+
+---
+
+### 2. Gestión de Errores: Cuarentena vs. Flags de Calidad
+
+Para no perder información clínica o contable valiosa, los errores se dividen en dos grupos:
+
+#### A. Errores críticos (van a Cuarentena)
+Son registros inservibles porque no se pueden identificar o situar en el tiempo. Se apartan en `*_cuarentena` con una columna `motivo_rechazo`:
+* **Pacientes:** Falta `id_paciente`, `nombre`, `primer_apellido` o la `fecha_nacimiento` es ilegible.
+* **Citas:** Falta `id_cita`, `id_paciente`, `fecha_cita` ilegible o `estado_cita` desconocido.
+* **Análisis:** Falta `id_analisis`, `id_paciente` o `fecha_toma` ilegible.
+* **Facturas:** Falta algún identificador, importe/fecha ilegible o `estado_pago` desconocido.
+
+#### B. Errores tolerados (pasan a Silver marcados con `dq_* = false`)
+El registro es válido para guardarse, pero tiene algún defecto que conviene filtrar en los informes finales:
+
+* **01_silver_pacientes:**
+  * *Limpieza:* Espacios sobrantes en nombres (`"  antonio  "` $\rightarrow$ `"Antonio"`), unificación de nacionalidad (`"espana"` $\rightarrow$ `"Española"`) y limpieza de tarjetas sanitarias.
+  * *Marcas de error:* Fechas de alta anteriores al nacimiento (`dq_fecha_alta_coherente`) y tarjetas que no cumplen el formato `SNS` + 10 dígitos (`dq_tarjeta_valida`).
+* **02_silver_citas:**
+  * *Limpieza:* Si una fecha viene sin hora (`dd-MM-yyyy`), se guarda a las `00:00:00` en lugar de descartarla.
+  * *Marcas de error:* Fechas sin hora (`dq_hora_conocida`), citas sin médico o sin motivo, duraciones irreales fuera de 5–240 min (`dq_duracion_valida`) o citas asociadas a pacientes inexistentes (`dq_paciente_existe`).
+* **03_silver_analisis:**
+  * *Limpieza:* Se separa el listado anidado de pruebas en una tabla hija (`analisis_resultados`), corrigiendo comas decimales (`"0,8"` $\rightarrow$ `0.8`) y estandarizando unidades.
+  * *Marcas de error:* Análisis sin resultados, valores fuera de rangos biológicos posibles (`dq_valor_plausible`), discrepancias entre el paciente de la cita y el del análisis (`dq_paciente_coincide_cita`) y aviso clínico si un valor está fuera del rango normal (`fuera_de_rango`).
+* **04_silver_facturas:**
+  * *Limpieza:* Se recalcula el importe total esperado (`base_imponible * (1 + iva_pct/100)`).
+  * *Marcas de error:* Descuadres de más de 1 céntimo entre el total registrado y el calculado (`dq_total_coherente`), IVAs distintos de 0 %, 10 % o 21 %, pagos anteriores a la fecha de emisión, facturas marcadas como *Pagada* sin método/fecha de pago, o citas facturadas dos veces (`dq_cita_duplicada`).
+
+### 3. Resultado de las Comprobaciones
+
 
