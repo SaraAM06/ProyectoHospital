@@ -170,8 +170,24 @@ Dentro del schema `bronze` creamos el volume `landing` y creamos los distintos d
 
 ![crear directorios](Imagenes/crear_directorios_volume.png)
 
-Dentro de la carpeta `analisis` y `citas` subimos manualmente los archivos `citas_medicas.csv` y `analisis_clinicos.json`.
+Subimos los distintos archivos en las carpetas correspondientes:
 
 ![upload json](Imagenes/upload_json.png)
 
 ![upload csv](Imagenes/upload_csv.png)
+
+En un primer momento las tablas de `pacientes` y `facturas` debían conectarse de manera dinámica. Me ha dado muchos problemas y por una cuestión de tiempo se me ha hecho imposible solucionarlos adecuadamente. Finalmente se ha optado por descargar el contenido de la base de datos en formato CSV y subirlos manualmente a las carpetas correspondientes del landing, al igual que con las otras dos fuentes de datos. Queda pendiente para, en un futuro, mejorar este punto de cara a tener un buen proyecto para mi portfolio. Adjunto las capturas de los archivos subidos manualmente.
+
+![upload pacientes](Imagenes/upload_pacientes.png)
+
+![upload facturas](Imagenes/upload_facturas.png)
+
+Para esta primera capa únicamente se ha procedido a subir los datos en bruto y cargarlos en las tablas correspondientes sin ninguna modificación. Adjunto captura en la que se puede comprobar que se han creado correctamente:
+
+![tablas bronze](Imagenes/capa_bronze_completada.png)
+
+Dentro de este repositorio, en la carpeta `Notebooks` -> `Bronze` puedes acceder a los distintos notebooks ejecutados en esta capa y su salida.
+
+## Capa Silver
+
+
