@@ -18,7 +18,15 @@ El objetivo de este proyecto es unificar los datos de las distintas fuentes, lim
 
 ## Tecnologías utilizadas durante el desarrollo
 
-
+* **Bases de datos relacionales:** SQL Server (T-SQL) y SQL Server Management Studio 22 (SSMS) para el diseño y generación de las fuentes transaccionales locales (`Pacientes` y `Facturas`).
+  
+* **Procesamiento y transformación:** Python y PySpark sobre Azure Databricks.
+  
+* **Almacenamiento y gobernanza:** Delta Lake y Unity Catalog (estructurado en catálogo `hospital_villa_salud` con arquitectura medallón `bronze`, `silver` y `gold`, además de volúmenes gestionados para el aterrizaje de ficheros).
+  
+* **Ingesta incremental:** Spark Structured Streaming con disparador `availableNow=True` y operaciones `MERGE INTO` (`upsert`).
+  
+* **Explotación y visualización:** Databricks SQL y Databricks AI/BI Dashboards.
 
 ## Preparación de las Fuentes de Datos
 
@@ -279,6 +287,8 @@ Construye las tablas centrales de eventos y métricas (hechos), cruzando las dis
 * **`fact_analisis_resultados`:** Une la cabecera y el detalle de analíticas (`silver.analisis` y `silver.analisis_resultados`) a nivel de cada parámetro medido (816 mediciones), conservando los indicadores de validez y resultados `fuera_de_rango`.
 * **Relaciones estrella:** Define las claves primarias y foráneas (`FOREIGN KEY ... NOT ENFORCED`) hacia las dimensiones para habilitar el diagrama relacional en Unity Catalog.
 
+![esquema estrella gold](Imagenes/esquema_relationship.png)
+
 ### 3. `03_gold_vistas_kpis.ipynb`
 Crea 4 vistas SQL agregadas listas para ser consumidas directamente por herramientas de BI o Databricks AI/BI Dashboards sin necesidad de escribir cruces complejos:
 * **`vw_kpi_citas_especialidad`:** Resume por mes, especialidad y médico el volumen de citas, la tasa de realización, la tasa de absentismo y la duración media de consulta.
@@ -295,6 +305,18 @@ Crea 4 vistas SQL agregadas listas para ser consumidas directamente por herramie
 ![notebook2](Imagenes/comprobacion_gold_2.png)
 
 ![notebook2](Imagenes/comprobacion_gold_3.png)
+
+### Explotación Visual (AI/BI Dashboard)
+
+Finalmente, se ha conectado un cuadro de mando en **Databricks AI/BI Dashboards** directamente sobre las vistas de la capa Gold para visualizar los principales indicadores operativos, clínicos y financieros del hospital:
+
+![dashboard calidad e ingresos](Imagenes/dashboard_1.png)
+
+![dashboard evolucion y citas](Imagenes/dashboard_2.png)
+
+Entre los principales hallazgos extraídos del modelo destacan:
+* **Calidad del dato:** Más del 92 % de los registros de pacientes, citas y análisis superan todas las reglas de validación, mientras que en facturación se aíslan eficazmente las facturas anuladas, duplicadas o con descuadres contables.
+* **Actividad y facturación:** *Cardiología* lidera la facturación total del hospital (3.164,70 €), aunque presenta también la mayor tasa de absentismo en consulta respecto a especialidades como *Medicina General* o *Pediatría*.
 
 ### Comprobaciones Notebook 3
 
