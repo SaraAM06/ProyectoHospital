@@ -29,8 +29,8 @@
   - [7.3. Notebook `03_gold_vistas_kpis.ipynb`](#73-notebook-03_gold_vistas_kpisipynb)
   - [7.4. Comprobaciones Notebook 1](#74-comprobaciones-notebook-1)
   - [7.5. Comprobaciones Notebook 2](#75-comprobaciones-notebook-2)
-  - [7.6. Explotación Visual (AI/BI Dashboard)](#76-explotación-visual-aibi-dashboard)
-  - [7.7. Comprobaciones Notebook 3](#77-comprobaciones-notebook-3)
+  - [7.6. Comprobaciones Notebook 3](#76-comprobaciones-notebook-3)
+  - [7.7. Explotación Visual (AI/BI Dashboard)](#77-explotación-visual-aibi-dashboard)
 
 ## 1. Explicación general del proyecto
 
@@ -336,7 +336,11 @@ Crea 4 vistas SQL agregadas listas para ser consumidas directamente por herramie
 
 ![notebook2](Imagenes/comprobacion_gold_3.png)
 
-### 7.6. Explotación Visual (AI/BI Dashboard)
+### 7.6. Comprobaciones Notebook 3
+
+![notebook3](Imagenes/comprobacion_gold_4.png)
+
+### 7.7. Explotación Visual (AI/BI Dashboard)
 
 Finalmente, se ha conectado un cuadro de mando en **Databricks AI/BI Dashboards** directamente sobre las vistas de la capa Gold para visualizar los principales indicadores operativos, clínicos y financieros del hospital:
 
@@ -348,6 +352,3 @@ Entre los principales hallazgos extraídos del modelo destacan:
 - **Calidad del dato:** Más del 92 % de los registros de pacientes, citas y análisis superan todas las reglas de validación, mientras que en facturación se aíslan eficazmente las facturas anuladas, duplicadas o con descuadres contables.
 - **Actividad y facturación:** *Cardiología* lidera la facturación total del hospital (3.164,70 €), aunque presenta también la mayor tasa de absentismo en consulta respecto a especialidades como *Medicina General* o *Pediatría*.
 
-### 7.7. Comprobaciones Notebook 3
-
-![notebook3](Imagenes/comprobacion_gold_4.png)
