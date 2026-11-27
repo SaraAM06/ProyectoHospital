@@ -87,7 +87,7 @@ Los campos elegidos son lógicos y se explican por sí solos a excepción del ú
 
 La columna updated_at no se actualiza automáticamente. Para este proyecto partimos de la lógica que este campo sí sería relleno automaticamente, no por el personal que introduce los datos, sino por el programa de gestión.
 
-La ingesta de datos de prueba se han hecho mediante el script "ingesta_datos.sql", archivo que puedes encontrar junto a esta misma documentación dentro de la carpeta correspondiente, "Fuente1_tabla_pacientes_sql".
+La ingesta de datos de prueba se han hecho mediante el script "ingesta_datos.sql", archivo que puedes encontrar junto a esta misma documentación dentro de la carpeta correspondiente, "Fuente1_Pacientes".
 
 Mencionar que se han introducido de manera intencional pequeños fallos, entre los que se encuentran: campos nulos, espacios extras, nacionalidades escritas de maneras distintas o discordancia de mayúsculas. Fallos sobre los que trabajaremos más adelante para su solución.
 
