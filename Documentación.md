@@ -258,3 +258,45 @@ El registro es válido para guardarse, pero tiene algún defecto que conviene fi
 ![facturas](Imagenes/comprobacion_facturas_1.png)
 
 ![facturas](Imagenes/comprobacion_facturas_2.png)
+
+## Capa Gold
+
+En esta última capa del modelo medallón (`hospital_villa_salud.gold`) transformamos las tablas limpias de Silver en un **modelo dimensional en estrella (Star Schema)** orientado al análisis de negocio y a la visualización en cuadros de mando.
+
+Para mantener el flujo ordenado y modular, el desarrollo se divide en **3 notebooks** dentro de `Notebooks/Gold`:
+
+### 1. `01_gold_dimensiones.ipynb`
+Construye las tablas maestras (dimensiones) que aportan contexto descriptivo a los hechos:
+* **`dim_calendario`:** Genera un calendario continuo desde `2020-01-01` hasta `2030-12-31` (4.018 días) con año, trimestre, mes, día de la semana e indicador de fin de semana para evitar huecos temporales en los gráficos.
+* **`dim_pacientes`:** Carga los 600 pacientes desde `silver.pacientes` mediante carga incremental (`MERGE`), calcula su **edad** y los segmenta por **grupo etario** (*Pediátrico*, *Adulto joven*, *Adulto* y *Senior*), además de resumir su calidad en un flag único (`es_registro_integro`).
+* **`dim_personal_medico`:** Extrae el catálogo único de médicos y sus especialidades a partir de `silver.citas`.
+* **Gestión de registros desconocidos y claves:** Incluye una fila comodín (`id = -1`) en pacientes y médicos para absorber registros huérfanos o sin asignar sin romper la integridad referencial, y declara las claves primarias (`PRIMARY KEY ... NOT ENFORCED`) en Unity Catalog.
+
+### 2. `02_gold_hechos.ipynb`
+Construye las tablas centrales de eventos y métricas (hechos), cruzando las distintas fuentes de Silver con las dimensiones creadas:
+* **`fact_citas`:** Almacena las 300 citas médicas vinculadas a fecha, paciente y médico, incorporando contadores numéricos (`1`/`0`) por estado (*realizada*, *cancelada*, *no presentado*) para facilitar el cálculo de tasas en BI.
+* **`fact_facturacion`:** Consolida las 204 facturas cruzándolas con `silver.citas` para asignarles especialidad y médico. Utiliza el importe recalculado (`total_neto_corregido`) para corregir descuadres de origen, calcula los días transcurridos hasta el pago y filtra mediante el indicador `es_factura_computable` las facturas anuladas, duplicadas o inconsistentes.
+* **`fact_analisis_resultados`:** Une la cabecera y el detalle de analíticas (`silver.analisis` y `silver.analisis_resultados`) a nivel de cada parámetro medido (816 mediciones), conservando los indicadores de validez y resultados `fuera_de_rango`.
+* **Relaciones estrella:** Define las claves primarias y foráneas (`FOREIGN KEY ... NOT ENFORCED`) hacia las dimensiones para habilitar el diagrama relacional en Unity Catalog.
+
+### 3. `03_gold_vistas_kpis.ipynb`
+Crea 4 vistas SQL agregadas listas para ser consumidas directamente por herramientas de BI o Databricks AI/BI Dashboards sin necesidad de escribir cruces complejos:
+* **`vw_kpi_citas_especialidad`:** Resume por mes, especialidad y médico el volumen de citas, la tasa de realización, la tasa de absentismo y la duración media de consulta.
+* **`vw_kpi_facturacion_mensual`:** Muestra la evolución mensual de ingresos totales, importes cobrados frente a pendientes, distribución por método de pago y plazo medio de cobro sobre facturas computables.
+* **`vw_kpi_analisis_clinicos`:** Agrupa las analíticas por laboratorio, tipo de prueba, parámetro y grupo de edad del paciente, calculando el porcentaje de mediciones fuera de rango.
+* **`vw_auditoria_calidad_medallon`:** Ofrece una comparativa ejecutiva entre el total de registros procesados y los registros 100 % válidos en cada entidad del hospital.
+
+### Comprobaciones Notebook 1
+
+![notebook1](Imagenes/comprobacion_gold_1.png)
+
+### Comprobaciones Notebook 2
+
+![notebook2](Imagenes/comprobacion_gold_2.png)
+
+![notebook2](Imagenes/comprobacion_gold_3.png)
+
+### Comprobaciones Notebook 3
+
+![notebook3](Imagenes/comprobacion_gold_4.png)
+
