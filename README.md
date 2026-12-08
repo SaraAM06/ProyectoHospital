@@ -107,6 +107,6 @@ Los datos son sintéticos, generados con errores intencionados para simular un e
 
 ## Autora
 
-Sara Antón Madero · [LinkedIn](https://www.linkedin.com/in/sara-antón-madero) · [GitHub](https://github.com/SaraAM06)
+Sara Antón Madero · [LinkedIn](www.linkedin.com/in/sara-antón-madero-13135235a) · [GitHub](https://github.com/SaraAM06)
 
 Proyecto realizado durante mi preparación de la certificación Microsoft DP-750.
